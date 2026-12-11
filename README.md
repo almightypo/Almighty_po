@@ -119,48 +119,54 @@ Search for `COMMENTS & REACTIONS` in any `posts/*/index.html` to find the block:
 
 ## 📈 Google Analytics 4 (GA4)
 
-Search for `ANALYTICS 4` in the HTML — there is a ready **HEAD slot on every page** (it is only an
-HTML comment, so it sends nothing until you fill it in):
+GA4 is **live on every page** with the Measurement ID **`G-EQ1R5E0JH7`** — one property covers the
+whole site. Each page carries the standard `gtag.js` snippet in `<head>`, just under the stylesheet:
 
-| File | Where the slot is |
+| File | GA4 tag |
 |---|---|
-| `index.html` | `<head>`, just under the stylesheet |
-| `404.html` | `<head>`, just under the stylesheet |
-| `posts/space-molly-journey/index.html` | `<head>`, just under the stylesheet |
-| `posts/space-molly-lineup-guide/index.html` | same |
+| `index.html` | ✅ `G-EQ1R5E0JH7` |
+| `404.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/a-misers-october/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/gacha-trip-fukuoka/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/han-chun-tang-choonsik/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/space-molly-journey/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/space-molly-lineup-guide/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/teletubbies-popup-seoul/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/toymaru/index.html` | ✅ `G-EQ1R5E0JH7` |
 
-1. In [GA4](https://analytics.google.com) create an account and a property, then add a **Web**
-   data stream with the URL `https://almightypo.github.io/Almighty_po/`.
-2. Copy the stream's **Measurement ID** — `Admin → Data streams → your stream → Measurement ID`
-   (looks like `G-XXXXXXXXXX`).
-3. Paste this into the slot on each page, replacing **every** `G-XXXXXXXXXX`:
-   ```html
-   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-   <script>
-     window.dataLayer = window.dataLayer || [];
-     function gtag(){dataLayer.push(arguments);}
-     gtag('js', new Date());
-     gtag('config', 'G-XXXXXXXXXX');
-   </script>
-   ```
-4. Commit and push, open the live site, then check `Reports → Realtime` in GA4 — your own visit
-   should appear within a minute.
+The snippet used on every page:
+
+```html
+<!-- Google tag (gtag.js) — GA4 Measurement ID G-EQ1R5E0JH7 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-EQ1R5E0JH7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-EQ1R5E0JH7');
+</script>
+```
 
 Notes:
 
 - One Measurement ID covers the whole site: use the same snippet on every page. A new post
-  starts as a copy of an existing `posts/…` folder, so the slot comes along automatically.
-- `404.html` is included so stray URLs get counted too. Delete that slot if you would rather not.
+  starts as a copy of an existing `posts/…` folder, so the tag comes along automatically — check
+  with `grep -rl G-EQ1R5E0JH7 --include=*.html .` after adding a page.
+- `404.html` is included so stray URLs get counted too. Delete that page's tag if you would rather not.
+- To confirm it is working, open the live site and check `Reports → Realtime` in
+  [GA4](https://analytics.google.com) — your own visit should appear within a minute.
+- Moving to a new property later means replacing **every** `G-EQ1R5E0JH7` in all HTML files.
 - GA4 sets cookies and sends data to Google. If you expect visitors from the EU/UK, add a consent
-  banner before you enable it; nothing is collected while the slot stays a comment.
+  banner.
 
 ---
 
 ## Adding a new post
 
 1. Copy `posts/space-molly-journey/` to `posts/your-new-slug/`, and rewrite the text. The copy
-   already carries the GA4 / AdSense slots and the giscus **Comments & reactions** block — keep
-   that `<section>` (search for `COMMENTS & REACTIONS`) so the new post gets its own thread.
+   already carries the live GA4 tag (`G-EQ1R5E0JH7`), the AdSense slots and the giscus
+   **Comments & reactions** block — keep that `<section>` (search for `COMMENTS & REACTIONS`) so
+   the new post gets its own thread.
 2. Put photos in `assets/images/your-new-slug/`.
 3. In `index.html`, copy one `<article class="card" data-category="…">` block and change the
    image, title, excerpt, date and links. Allowed `data-category` values: `space-molly`,
