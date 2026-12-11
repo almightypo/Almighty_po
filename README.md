@@ -54,6 +54,45 @@ Search for `ADSENSE` in the HTML. There are **two slots per page**:
 
 ---
 
+## 📈 Google Analytics 4 (GA4)
+
+Search for `ANALYTICS 4` in the HTML — there is a ready **HEAD slot on every page** (it is only an
+HTML comment, so it sends nothing until you fill it in):
+
+| File | Where the slot is |
+|---|---|
+| `index.html` | `<head>`, just under the stylesheet |
+| `404.html` | `<head>`, just under the stylesheet |
+| `posts/space-molly-journey/index.html` | `<head>`, just under the stylesheet |
+| `posts/space-molly-lineup-guide/index.html` | same |
+
+1. In [GA4](https://analytics.google.com) create an account and a property, then add a **Web**
+   data stream with the URL `https://almightypo.github.io/Almighty_po/`.
+2. Copy the stream's **Measurement ID** — `Admin → Data streams → your stream → Measurement ID`
+   (looks like `G-XXXXXXXXXX`).
+3. Paste this into the slot on each page, replacing **every** `G-XXXXXXXXXX`:
+   ```html
+   <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+   <script>
+     window.dataLayer = window.dataLayer || [];
+     function gtag(){dataLayer.push(arguments);}
+     gtag('js', new Date());
+     gtag('config', 'G-XXXXXXXXXX');
+   </script>
+   ```
+4. Commit and push, open the live site, then check `Reports → Realtime` in GA4 — your own visit
+   should appear within a minute.
+
+Notes:
+
+- One Measurement ID covers the whole site: use the same snippet on all four pages. A new post
+  starts as a copy of an existing `posts/…` folder, so the slot comes along automatically.
+- `404.html` is included so stray URLs get counted too. Delete that slot if you would rather not.
+- GA4 sets cookies and sends data to Google. If you expect visitors from the EU/UK, add a consent
+  banner before you enable it; nothing is collected while the slot stays a comment.
+
+---
+
 ## Adding a new post
 
 1. Copy `posts/space-molly-journey/` to `posts/your-new-slug/`, and rewrite the text.
