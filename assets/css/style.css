@@ -478,7 +478,7 @@ p { margin: 0 0 1.15em; }
 
   .site-header__inner {
     flex-wrap: wrap; justify-content: flex-start;
-    min-height: 0; padding: 9px 0 10px; gap: 6px 12px;
+    min-height: 0; padding-block: 9px 10px; gap: 6px 12px;
   }
   .brand { width: 100%; gap: 10px; }
   .brand__mark { width: 34px; height: 34px; flex: 0 0 34px; font-size: 15px; }
