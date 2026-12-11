@@ -23,7 +23,7 @@ assets/images/lineup/                       lineup charts for Series 1–5 (seri
 assets/images/wishlist/                     Series 5 wishlist cuts (burger-bunny, robotooty, teletubbies, tmnt)
 assets/images/toymaru/                      photos from the Naver post "토이마루 구경 갔다" (8 files, full size)
 assets/images/a-misers-october/             photos from the Naver post "10월 나의 덕질 기록" + official lineup charts (35 files)
-assets/images/gacha-trip-fukuoka/           all 70 photos from the Naver post "가챠 여행 in 후쿠오카", full size, including the official lineup card of every series (14 lineups)
+assets/images/gacha-trip-fukuoka/           all 70 photos from the Naver post "가챠 여행 in 후쿠오카", full size, including the official lineup card of every series (15 lineups)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
