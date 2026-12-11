@@ -16,7 +16,7 @@ posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: S
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
-assets/images/lineup/                       lineup images for Series 1–4 (4 files)
+assets/images/lineup/                       lineup images for Series 1–5 (6 files, incl. Series 5 specials)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
