@@ -313,7 +313,7 @@ p { margin: 0 0 1.15em; }
   margin-top: 10px; font-size: 13px; color: var(--muted);
   text-align: center; line-height: 1.55;
 }
-.prose .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+.prose .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; margin: 2em 0; }
 .prose .pair figure { margin: 0; }
 .prose figure.is-portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
 
