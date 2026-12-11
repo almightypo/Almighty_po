@@ -30,6 +30,8 @@ assets/images/gacha-trip-fukuoka/           all 70 photos from the Naver post "�
 assets/images/teletubbies-popup-seoul/      all 21 photos from the Naver post "더 현대 텔레토비 팝업 다녀왔다" + 5 official images (MD list, spend-and-get gifts, mascot suits, MISSHA visuals) = 26 files
 assets/images/han-chun-tang-choonsik/       all 14 unique photos from the Naver post "한춘탕 플로키 춘식이 득탬했따" (the 15th upload was a byte-identical duplicate) + the official Kakao Friends nine-character lineup (kakao-friends-lineup.png, transparent) = 15 files
 assets/images/teletubbies-thankyou-mart/    all 39 photos from the Naver post "일본 땡큐마트에서 산 텔레토비 굿즈", full size, in the original order
+assets/images/site-thumbnail.jpg            home hero photo (1200×900) — the Sylvanian babies, Dec 2026
+assets/images/og-cover.jpg                  link-preview cover (1200×630) behind og:image / twitter:image on the home page
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 

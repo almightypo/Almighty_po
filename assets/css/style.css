@@ -157,6 +157,20 @@ p { margin: 0 0 1.15em; }
 }
 .hero__doodles { font-size: 20px; color: var(--pink); letter-spacing: 12px; margin-top: 18px; }
 
+/* the representative photo at the top of the home hero — a small tilted print */
+.hero__badge {
+  display: block;
+  width: min(258px, 70vw);
+  margin: 0 auto 24px;
+  padding: 8px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  transform: rotate(-1.8deg);
+}
+.hero__badge img { width: 100%; border-radius: 12px; }
+
 .filters {
   display: flex; flex-wrap: wrap; justify-content: center; gap: 9px;
   padding: 14px 0 30px;
