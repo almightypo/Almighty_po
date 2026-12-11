@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Almighty Po's Toybox">
+  <defs>
+    <radialGradient id="g" cx="34%" cy="30%" r="78%">
+      <stop offset="0" stop-color="#ffd9e2"/>
+      <stop offset="0.62" stop-color="#e993a8"/>
+      <stop offset="1" stop-color="#c8607a"/>
+    </radialGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#fbf5ec"/>
+  <circle cx="32" cy="33" r="21" fill="url(#g)"/>
+  <circle cx="32" cy="33" r="21" fill="none" stroke="#fffdf9" stroke-width="2.5" opacity="0.85"/>
+  <text x="32" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="bold" fill="#fffdf9">Po</text>
+</svg>
