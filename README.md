@@ -15,6 +15,7 @@ posts/space-molly-journey/index.html        Post 1 — "Three Blind Boxes, Eleve
 posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: Series 1–5"
 posts/toymaru/index.html                    Post 3 — "Toymaru, and the Bread I Bought Instead"
 posts/a-misers-october/index.html           Post 4 — "A Miser's October, Itemised"
+posts/gacha-trip-fukuoka/index.html          Post 5 — "Nineteen Gachas in Fukuoka, by Ferry" (a November 2025 trip, published a year on)
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
@@ -22,6 +23,7 @@ assets/images/lineup/                       lineup charts for Series 1–5 (seri
 assets/images/wishlist/                     Series 5 wishlist cuts (burger-bunny, robotooty, teletubbies, tmnt)
 assets/images/toymaru/                      photos from the Naver post "토이마루 구경 갔다" (8 files, full size)
 assets/images/a-misers-october/             photos from the Naver post "10월 나의 덕질 기록" + official lineup charts (35 files)
+assets/images/gacha-trip-fukuoka/           all 70 photos from the Naver post "가챠 여행 in 후쿠오카", full size, including the official lineup card of every series (14 lineups)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
@@ -40,6 +42,7 @@ Search for `SUPPORT SLOT` in the HTML. There are **three** places:
 | `posts/space-molly-lineup-guide/index.html` | same as above |
 | `posts/toymaru/index.html` | same as above |
 | `posts/a-misers-october/index.html` | same as above |
+| `posts/gacha-trip-fukuoka/index.html` | same as above |
 
 Replace `https://ko-fi.com/` with your real page (e.g. `https://ko-fi.com/almightypo`). If you use Buy Me a Coffee
 instead, replace the `support-btn--ghost` link too (`https://www.buymeacoffee.com/yourname`).
