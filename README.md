@@ -17,6 +17,7 @@ posts/toymaru/index.html                    Post 3 — "Toymaru, and the Bread I
 posts/a-misers-october/index.html           Post 4 — "A Miser's October, Itemised"
 posts/gacha-trip-fukuoka/index.html          Post 5 — "Nineteen Gachas in Fukuoka, by Ferry" (a November 2025 trip, published a year on)
 posts/teletubbies-popup-seoul/index.html     Post 6 — "Teletubbies at The Hyundai Seoul" (a November 2025 pop-up, written up a year on)
+posts/han-chun-tang-choonsik/index.html      Post 7 — "Han Chun-tang: Choonsik in a Bathhouse Cap" (a November 2025 duty-free order, written up a year on)
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
@@ -26,6 +27,7 @@ assets/images/toymaru/                      photos from the Naver post "토이�
 assets/images/a-misers-october/             photos from the Naver post "10월 나의 덕질 기록" + official lineup charts (35 files)
 assets/images/gacha-trip-fukuoka/           all 70 photos from the Naver post "가챠 여행 in 후쿠오카", full size, including the official lineup card of every series (15 lineups)
 assets/images/teletubbies-popup-seoul/      all 21 photos from the Naver post "더 현대 텔레토비 팝업 다녀왔다" + 5 official images (MD list, spend-and-get gifts, mascot suits, MISSHA visuals) = 26 files
+assets/images/han-chun-tang-choonsik/       all 14 unique photos from the Naver post "한춘탕 플로키 춘식이 득탬했따" (the 15th upload was a byte-identical duplicate) + the official Kakao Friends nine-character lineup (kakao-friends-lineup.png, transparent) = 15 files
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
@@ -46,6 +48,7 @@ Search for `SUPPORT SLOT` in the HTML. There are **three** places:
 | `posts/a-misers-october/index.html` | same as above |
 | `posts/gacha-trip-fukuoka/index.html` | same as above |
 | `posts/teletubbies-popup-seoul/index.html` | same as above |
+| `posts/han-chun-tang-choonsik/index.html` | same as above |
 
 Replace `https://ko-fi.com/` with your real page (e.g. `https://ko-fi.com/almightypo`). If you use Buy Me a Coffee
 instead, replace the `support-btn--ghost` link too (`https://www.buymeacoffee.com/yourname`).
