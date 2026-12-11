@@ -12,11 +12,12 @@ An English-language toy blog from Seoul, built as plain HTML/CSS and published w
 ```
 index.html                                  card-gallery home page (filters + cards)
 posts/space-molly-journey/index.html        Post 1 — "Three Blind Boxes, Eleven Days"
-posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: Series 1–4"
+posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: Series 1–5"
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
-assets/images/lineup/                       lineup images for Series 1–5 (6 files, incl. Series 5 specials)
+assets/images/lineup/                       lineup charts for Series 1–5 (series-5-full.jpg = all 16 Series 5 designs in one chart)
+assets/images/wishlist/                     Series 5 wishlist cuts (burger-bunny, robotooty, teletubbies, tmnt)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
