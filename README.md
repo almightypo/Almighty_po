@@ -20,6 +20,7 @@ posts/teletubbies-popup-seoul/index.html     Post 6 — "Teletubbies at The Hyun
 posts/han-chun-tang-choonsik/index.html      Post 7 — "Han Chun-tang: Choonsik in a Bathhouse Cap" (a November 2025 duty-free order, written up a year on)
 posts/teletubbies-thankyou-mart/index.html   Post 8 — "Teletubbies for ¥390: Seven Things from Thank You Mart" (a December 2025 haul, written up a year on)
 posts/three-karrot-trades/index.html         Post 9 — "3 Karrot Hunts on a Cold Saturday" (a December 2025 Karrot morning, written up a year on)
+posts/daily-gacha-routine/index.html        Post 10 — "Ten Days of 1,000-Won Gachas" (a December 2025 capsule routine at Kukje, written up a year on)
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
@@ -32,6 +33,7 @@ assets/images/teletubbies-popup-seoul/      all 21 photos from the Naver post "�
 assets/images/han-chun-tang-choonsik/       all 14 unique photos from the Naver post "한춘탕 플로키 춘식이 득탬했따" (the 15th upload was a byte-identical duplicate) + the official Kakao Friends nine-character lineup (kakao-friends-lineup.png, transparent) = 15 files
 assets/images/teletubbies-thankyou-mart/    all 39 photos from the Naver post "일본 땡큐마트에서 산 텔레토비 굿즈", full size, in the original order
 assets/images/three-karrot-trades/          all 25 photos from the Naver post "자린고비 프로 당근러" + 4 official images (Nursery Friends 5747 full set, Baby Fun Hair Series all eight and the brown rabbit baby, Monchhichi × Hello Kitty all five) = 29 files
+assets/images/daily-gacha-routine/           all 22 photos from the Naver post "매일가챠루틴 10일차 기록지" + 1 frame from the turntable video + 4 series lineups (Qualia Frog Rikishi 2, TOYS SPIRITS record player, Bandai Bread Thief clips, TAMA-KYU Kuroro) = 27 files
 assets/images/site-thumbnail.jpg            home hero photo (1200×900) — the Sylvanian babies, Dec 2026
 assets/images/og-cover.jpg                  link-preview cover (1200×630) behind og:image / twitter:image on the home page
 404.html  robots.txt  sitemap.xml  .nojekyll
@@ -57,6 +59,7 @@ Search for `SUPPORT SLOT` in the HTML. There are **three** places:
 | `posts/han-chun-tang-choonsik/index.html` | same as above |
 | `posts/teletubbies-thankyou-mart/index.html` | same as above |
 | `posts/three-karrot-trades/index.html` | same as above |
+| `posts/daily-gacha-routine/index.html` | same as above |
 
 Replace `https://ko-fi.com/` with your real page (e.g. `https://ko-fi.com/almightypo`). If you use Buy Me a Coffee
 instead, replace the `support-btn--ghost` link too (`https://www.buymeacoffee.com/yourname`).
@@ -139,6 +142,7 @@ whole site. Each page carries the standard `gtag.js` snippet in `<head>`, just u
 | `posts/han-chun-tang-choonsik/index.html` | ✅ `G-EQ1R5E0JH7` |
 | `posts/teletubbies-thankyou-mart/index.html` | ✅ `G-EQ1R5E0JH7` |
 | `posts/three-karrot-trades/index.html` | ✅ `G-EQ1R5E0JH7` |
+| `posts/daily-gacha-routine/index.html` | ✅ `G-EQ1R5E0JH7` |
 | `posts/space-molly-journey/index.html` | ✅ `G-EQ1R5E0JH7` |
 | `posts/space-molly-lineup-guide/index.html` | ✅ `G-EQ1R5E0JH7` |
 | `posts/teletubbies-popup-seoul/index.html` | ✅ `G-EQ1R5E0JH7` |

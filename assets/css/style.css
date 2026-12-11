@@ -375,6 +375,21 @@ p { margin: 0 0 1.15em; }
   padding: 4px 12px; border-radius: 999px;
 }
 
+/* 6b-2) shorts links (one per day, in the daily-routine post) -------------- */
+.prose .shortlink {
+  display: inline-block; margin: 0 0 1.9em;
+  font-family: var(--sans); font-size: 13.5px; font-weight: 600; letter-spacing: 0.02em;
+  color: var(--ink); background: var(--paper);
+  border: 1px solid var(--line); border-radius: 999px;
+  padding: 9px 17px; box-shadow: var(--shadow-sm);
+  transition: border-color 0.18s, color 0.18s, transform 0.18s;
+}
+.prose .shortlink::before {
+  content: "\25B6"; font-size: 9px; color: var(--pink-deep);
+  margin-right: 9px; vertical-align: 1px;
+}
+.prose .shortlink:hover { border-color: var(--pink); color: var(--pink-deep); transform: translateY(-1px); }
+
 /* 6c) wishlist cards ------------------------------------------------------ */
 .prose .wishlist {
   list-style: none; padding: 0; margin: 1.5em 0 2.2em;
