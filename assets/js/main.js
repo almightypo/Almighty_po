@@ -17,6 +17,7 @@
 
   var EMPTY_COPY = {
     all: 'Nothing here yet — the first card lands soon.',
+    teletubbies: 'No Teletubbies posts under this filter yet — hard to believe, given the shelf.',
     'space-molly': 'No Space Molly posts yet. They are coming — the shelf is full, the writing is slow.',
     sylvanian: 'Sylvanian shelves are still being dusted. First tour coming soon.',
     chiikawa: 'Chiikawa is on the desk, not yet on the page. Coming soon.',
@@ -28,7 +29,9 @@
   function apply(filter) {
     var shown = 0;
     cards.forEach(function (card) {
-      var match = filter === 'all' || card.getAttribute('data-category') === filter;
+      /* a card may sit in more than one collection: data-category="teletubbies haul" */
+      var cats = ' ' + (card.getAttribute('data-category') || '') + ' ';
+      var match = filter === 'all' || cats.indexOf(' ' + filter + ' ') !== -1;
       card.hidden = !match;
       if (match) { shown += 1; }
     });
