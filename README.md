@@ -19,7 +19,7 @@ posts/gacha-trip-fukuoka/index.html          Post 5 — "Nineteen Gachas in Fuku
 posts/teletubbies-popup-seoul/index.html     Post 6 — "Teletubbies at The Hyundai Seoul" (a November 2025 pop-up, written up a year on)
 posts/han-chun-tang-choonsik/index.html      Post 7 — "Han Chun-tang: Choonsik in a Bathhouse Cap" (a November 2025 duty-free order, written up a year on)
 posts/teletubbies-thankyou-mart/index.html   Post 8 — "Teletubbies for ¥390: Seven Things from Thank You Mart" (a December 2025 haul, written up a year on)
-posts/three-karrot-trades/index.html         Post 9 — "Three Karrot Trades on a Cold Saturday" (a December 2025 Karrot morning, written up a year on)
+posts/three-karrot-trades/index.html         Post 9 — "3 Karrot Hunts on a Cold Saturday" (a December 2025 Karrot morning, written up a year on)
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
