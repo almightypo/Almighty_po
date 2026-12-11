@@ -13,11 +13,13 @@ An English-language toy blog from Seoul, built as plain HTML/CSS and published w
 index.html                                  card-gallery home page (filters + cards)
 posts/space-molly-journey/index.html        Post 1 — "Three Blind Boxes, Eleven Days"
 posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: Series 1–5"
+posts/toymaru/index.html                    Post 3 — "Toymaru, and the Bread I Bought Instead"
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
 assets/images/lineup/                       lineup charts for Series 1–5 (series-5-full.jpg = all 16 Series 5 designs in one chart)
 assets/images/wishlist/                     Series 5 wishlist cuts (burger-bunny, robotooty, teletubbies, tmnt)
+assets/images/toymaru/                      photos from the Naver post "토이마루 구경 갔다" (8 files, full size)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
@@ -34,6 +36,7 @@ Search for `SUPPORT SLOT` in the HTML. There are **three** places:
 | `index.html` | header "☕ Tip jar" link + footer "☕ Buy me a coffee" link |
 | `posts/space-molly-journey/index.html` | header link, the `support-btn` block before the related post, footer link |
 | `posts/space-molly-lineup-guide/index.html` | same as above |
+| `posts/toymaru/index.html` | same as above |
 
 Replace `https://ko-fi.com/` with your real page (e.g. `https://ko-fi.com/almightypo`). If you use Buy Me a Coffee
 instead, replace the `support-btn--ghost` link too (`https://www.buymeacoffee.com/yourname`).
@@ -99,7 +102,8 @@ Notes:
 2. Put photos in `assets/images/your-new-slug/`.
 3. In `index.html`, copy one `<article class="card" data-category="…">` block and change the
    image, title, excerpt, date and links. Allowed `data-category` values: `space-molly`,
-   `sylvanian`, `chiikawa`, `korea-limited` — these match the filter chips.
+   `sylvanian`, `chiikawa`, `korea-limited`, `seoul-shops` — these match the filter chips
+   (a new category also needs a chip in `#filters` and an `EMPTY_COPY` line in `assets/js/main.js`).
 4. Every path inside a post page is relative (`../../assets/…`, `../other-post/`), which keeps
    the site working whether it lives at a root domain or a `/repo/` subpath.
 
