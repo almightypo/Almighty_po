@@ -33,7 +33,7 @@ assets/images/teletubbies-popup-seoul/      all 21 photos from the Naver post "�
 assets/images/han-chun-tang-choonsik/       all 14 unique photos from the Naver post "한춘탕 플로키 춘식이 득탬했따" (the 15th upload was a byte-identical duplicate) + the official Kakao Friends nine-character lineup (kakao-friends-lineup.png, transparent) = 15 files
 assets/images/teletubbies-thankyou-mart/    all 39 photos from the Naver post "일본 땡큐마트에서 산 텔레토비 굿즈", full size, in the original order
 assets/images/three-karrot-trades/          all 25 photos from the Naver post "자린고비 프로 당근러" + 4 official images (Nursery Friends 5747 full set, Baby Fun Hair Series all eight and the brown rabbit baby, Monchhichi × Hello Kitty all five) = 29 files
-assets/images/daily-gacha-routine/           all 22 photos from the Naver post "매일가챠루틴 10일차 기록지" + 1 frame from the turntable video + 4 series lineups (Qualia Frog Rikishi 2, TOYS SPIRITS record player, Bandai Bread Thief clips, TAMA-KYU Kuroro) = 27 files
+assets/images/daily-gacha-routine/           all 22 photos from the Naver post "매일가챠루틴 10일차 기록지" + 1 frame from the turntable video + 5 series lineups (Qualia Frog Rikishi 2, TOYS SPIRITS record player, Bandai Bread Thief clips, TAMA-KYU Kuroro, NIC Panty Rabbit) = 28 files
 assets/images/site-thumbnail.jpg            home hero photo (1200×900) — the Sylvanian babies, Dec 2026
 assets/images/og-cover.jpg                  link-preview cover (1200×630) behind og:image / twitter:image on the home page
 404.html  robots.txt  sitemap.xml  .nojekyll
