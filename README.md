@@ -69,6 +69,54 @@ Search for `ADSENSE` in the HTML. There are **two slots per page**:
 
 ---
 
+## 💬 Comments & reactions (giscus)
+
+Every post ends with a **Comments & reactions** card just above *Keep reading*. It is
+[giscus](https://giscus.app), which keeps the threads as GitHub Discussions in this repository:
+readers sign in with a free GitHub account to comment or add a ♥, and nothing is stored anywhere
+else.
+
+| Setting | Value |
+|---|---|
+| Repository | `almightypo/Almighty_po` — `data-repo-id="R_kgDOWO-57Q"` |
+| Discussion category | `General` — `data-category-id="DIC_kwDOWO-57c4DNNCX"` |
+| Mapping | `pathname` — one thread per post URL |
+| Reactions (♥) | on — `data-reactions-enabled="1"` |
+| Input position / theme / language | `top` / `light` / `en` |
+
+Search for `COMMENTS & REACTIONS` in any `posts/*/index.html` to find the block:
+
+```html
+<section class="comments" aria-labelledby="comments-title">
+  <h2 class="comments__label" id="comments-title">Comments &amp; reactions</h2>
+  <p class="comments__lead">…</p>
+  <div class="giscus">
+    <script src="https://giscus.app/client.js"
+            data-repo="almightypo/Almighty_po"
+            data-repo-id="R_kgDOWO-57Q"
+            data-category="General"
+            data-category-id="DIC_kwDOWO-57c4DNNCX"
+            data-mapping="pathname" …
+            data-reactions-enabled="1"
+            data-theme="light"
+            data-lang="en"
+            crossorigin="anonymous" async>
+    </script>
+  </div>
+</section>
+```
+
+- **Reading and moderating:** <https://github.com/almightypo/Almighty_po/discussions> → *General*.
+  Each thread is titled with its post path, and comments/reactions show up there.
+- **A new post gets comments automatically** if you copy an existing `posts/…` folder (see below);
+  the `pathname` mapping keeps every post on its own thread.
+- **Discussions must stay enabled** (Settings → General → Features → Discussions). If they are
+  turned off the widget shows a “discussion not found” message instead of the comment box.
+- **If the repository is ever renamed** (see “Note on the URL”), re-generate both IDs at
+  <https://giscus.app> and replace them in all posts — otherwise threads point at the old repo.
+
+---
+
 ## 📈 Google Analytics 4 (GA4)
 
 Search for `ANALYTICS 4` in the HTML — there is a ready **HEAD slot on every page** (it is only an
@@ -110,7 +158,9 @@ Notes:
 
 ## Adding a new post
 
-1. Copy `posts/space-molly-journey/` to `posts/your-new-slug/`, and rewrite the text.
+1. Copy `posts/space-molly-journey/` to `posts/your-new-slug/`, and rewrite the text. The copy
+   already carries the GA4 / AdSense slots and the giscus **Comments & reactions** block — keep
+   that `<section>` (search for `COMMENTS & REACTIONS`) so the new post gets its own thread.
 2. Put photos in `assets/images/your-new-slug/`.
 3. In `index.html`, copy one `<article class="card" data-category="…">` block and change the
    image, title, excerpt, date and links. Allowed `data-category` values: `space-molly`,
