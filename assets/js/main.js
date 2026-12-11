@@ -21,6 +21,7 @@
     sylvanian: 'Sylvanian shelves are still being dusted. First tour coming soon.',
     chiikawa: 'Chiikawa is on the desk, not yet on the page. Coming soon.',
     'korea-limited': 'Korea-only releases are being photographed. Coming soon.',
+    haul: 'No hauls yet. The next one is already in a paper bag somewhere.',
     'seoul-shops': 'More shop visits are on the way. Next time I will actually buy something.'
   };
 

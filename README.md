@@ -14,12 +14,14 @@ index.html                                  card-gallery home page (filters + ca
 posts/space-molly-journey/index.html        Post 1 — "Three Blind Boxes, Eleven Days"
 posts/space-molly-lineup-guide/index.html   Post 2 — "MEGA SPACE MOLLY 100%: Series 1–5"
 posts/toymaru/index.html                    Post 3 — "Toymaru, and the Bread I Bought Instead"
+posts/a-misers-october/index.html           Post 4 — "A Miser's October, Itemised"
 assets/css/style.css                        all styling (colors live in :root at the top)
 assets/js/main.js                           category filter, footer year
 assets/images/space-molly-journey/          photos from the Naver post (7 files)
 assets/images/lineup/                       lineup charts for Series 1–5 (series-5-full.jpg = all 16 Series 5 designs in one chart)
 assets/images/wishlist/                     Series 5 wishlist cuts (burger-bunny, robotooty, teletubbies, tmnt)
 assets/images/toymaru/                      photos from the Naver post "토이마루 구경 갔다" (8 files, full size)
+assets/images/a-misers-october/             photos from the Naver post "10월 나의 덕질 기록" + official lineup charts (34 files)
 404.html  robots.txt  sitemap.xml  .nojekyll
 ```
 
@@ -37,6 +39,7 @@ Search for `SUPPORT SLOT` in the HTML. There are **three** places:
 | `posts/space-molly-journey/index.html` | header link, the `support-btn` block before the related post, footer link |
 | `posts/space-molly-lineup-guide/index.html` | same as above |
 | `posts/toymaru/index.html` | same as above |
+| `posts/a-misers-october/index.html` | same as above |
 
 Replace `https://ko-fi.com/` with your real page (e.g. `https://ko-fi.com/almightypo`). If you use Buy Me a Coffee
 instead, replace the `support-btn--ghost` link too (`https://www.buymeacoffee.com/yourname`).
@@ -88,7 +91,7 @@ HTML comment, so it sends nothing until you fill it in):
 
 Notes:
 
-- One Measurement ID covers the whole site: use the same snippet on all four pages. A new post
+- One Measurement ID covers the whole site: use the same snippet on every page. A new post
   starts as a copy of an existing `posts/…` folder, so the slot comes along automatically.
 - `404.html` is included so stray URLs get counted too. Delete that slot if you would rather not.
 - GA4 sets cookies and sends data to Google. If you expect visitors from the EU/UK, add a consent
@@ -102,7 +105,7 @@ Notes:
 2. Put photos in `assets/images/your-new-slug/`.
 3. In `index.html`, copy one `<article class="card" data-category="…">` block and change the
    image, title, excerpt, date and links. Allowed `data-category` values: `space-molly`,
-   `sylvanian`, `chiikawa`, `korea-limited`, `seoul-shops` — these match the filter chips
+   `sylvanian`, `chiikawa`, `korea-limited`, `haul`, `seoul-shops` — these match the filter chips
    (a new category also needs a chip in `#filters` and an `EMPTY_COPY` line in `assets/js/main.js`).
 4. Every path inside a post page is relative (`../../assets/…`, `../other-post/`), which keeps
    the site working whether it lives at a root domain or a `/repo/` subpath.
