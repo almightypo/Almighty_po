@@ -459,6 +459,8 @@ p { margin: 0 0 1.15em; }
 /* 7b) comments + reactions (giscus) --------------------------------------- */
 .comments {
   margin-top: 22px;
+  /* keeps the sticky header from covering the heading when the jump button scrolls here */
+  scroll-margin-top: 88px;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -473,6 +475,8 @@ p { margin: 0 0 1.15em; }
   color: var(--ink);
   margin: 0 0 6px;
 }
+/* the heading takes script focus after the jump; no box needed around a title */
+.comments__label:focus { outline: none; }
 .comments__lead {
   max-width: 540px;
   margin: 0 0 16px;
@@ -488,6 +492,70 @@ p { margin: 0 0 1.15em; }
   min-width: 0;
   border: 0;
   color-scheme: light;
+}
+
+/* floating "♥ · Comments" jump — built by main.js only where section.comments exists */
+.comments-jump {
+  position: fixed;
+  right: max(18px, env(safe-area-inset-right));
+  bottom: max(18px, env(safe-area-inset-bottom));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 9px 17px 9px 16px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-family: var(--sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  box-shadow: 0 10px 24px -14px rgba(70, 45, 30, 0.45), var(--shadow-sm);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+  transition: opacity 0.28s ease, transform 0.28s ease, visibility 0.28s ease,
+              border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+}
+.comments-jump:hover {
+  border-color: var(--pink);
+  color: var(--ink);
+  box-shadow: 0 14px 28px -14px rgba(70, 45, 30, 0.5), var(--shadow-sm);
+  transform: translateY(-1px);
+}
+.comments-jump:active { transform: translateY(0); }
+.comments-jump:focus-visible {
+  outline: 2px solid var(--pink-deep);
+  outline-offset: 3px;
+}
+.comments-jump__heart {
+  color: var(--berry);
+  font-size: 15px;
+  line-height: 1;
+}
+.comments-jump__dot { color: var(--muted); }
+.comments-jump.is-hidden {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(10px);
+}
+
+@media (max-width: 560px) {
+  .comments-jump {
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
+    min-height: 42px;
+    padding: 9px 15px 9px 14px;
+    font-size: 13px;
+    gap: 6px;
+  }
 }
 
 /* 8) footer ---------------------------------------------------------------- */
