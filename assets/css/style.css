@@ -257,8 +257,8 @@ p { margin: 0 0 1.15em; }
 .post__hero img { width: 100%; max-height: 560px; object-fit: cover; object-position: 50% 30%; }
 
 .series-strip {
-  max-width: 820px; margin: 0 auto 42px;
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px;
+  max-width: 900px; margin: 0 auto 42px;
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px;
 }
 .series-strip a {
   display: block; text-decoration: none;
@@ -275,7 +275,6 @@ p { margin: 0 0 1.15em; }
 @media (max-width: 640px) {
   .series-strip { grid-template-columns: repeat(2, 1fr); }
 }
-
 .prose { max-width: var(--wrap-narrow); margin: 0 auto; font-size: 17.5px; color: var(--ink); }
 .prose h2 {
   font-size: 30px; margin: 2.1em 0 0.55em;
@@ -316,6 +315,7 @@ p { margin: 0 0 1.15em; }
 .prose .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; margin: 2em 0; }
 .prose .pair figure { margin: 0; }
 .prose figure.is-portrait { max-width: 420px; margin-left: auto; margin-right: auto; }
+.prose figure.is-chart { max-width: 430px; margin-left: auto; margin-right: auto; }
 
 .note-box {
   margin: 2em 0;
