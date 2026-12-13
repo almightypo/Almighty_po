@@ -17,8 +17,10 @@
        3. Delete the robots noindex line below.
        4. Add one <article class="card" data-category="hauls"> to index.html,
           using assets/images/fandom-backlog/00-hero-collage.jpg as the
-          home-card thumbnail (the same image as og:image and the hero — 4:5,
-          so it fills the card without cropping), and one <url> to sitemap.xml.
+          home-card thumbnail (the same image as og:image and the hero). It is
+          1200×1270, a little wider than square, so the card's 4:5 frame crops
+          roughly 15% of the width (7–8% at each side of the gingham border) —
+          look at the card before publishing. Then add one <url> to sitemap.xml.
      ============================================================================ -->
 <meta name="robots" content="noindex, nofollow">
 <title>Fandom Backlog: New Teletubbies, Gacha, Sylvanian and a Monchhichi Keyring (May 2026) — Almighty Po's Toybox</title>
@@ -37,7 +39,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Fandom Backlog: New Teletubbies, Gacha, Sylvanian and a Monchhichi Keyring (May 2026)">
 <meta name="twitter:image" content="https://almightypo.github.io/Almighty_po/assets/images/fandom-backlog/00-hero-collage.jpg">
-<meta name="twitter:image:alt" content="An eleven-photo grid on cream: the parcel from Japan with a red Teletubbies plush and pouch, a rabbit-ear Teletubby, a Sylvanian panda newborn and a mummy panda, a miniature gacha tea set, a water drop bear in its box, two heart-shaped Monchhichi tins, Pop Mart Care Bears with a deer, a page of Teletubbies bread seals, The Tale of Peter Rabbit and Dr. Seuss's Sleep Book">
+<meta name="twitter:image:alt" content="An eight-photo collage in a pink lace frame on pink gingham: the parcel from Japan with a red Teletubbies plush, a rabbit-ear Teletubby, a Sylvanian panda newborn and a mummy panda, a miniature gacha tea set, a water drop bear in its box, two heart-shaped Monchhichi tins, and Pop Mart Care Bears with a fairy deer">
 
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,17 +121,18 @@
     </div>
   </header>
 
-  <!-- Cover: a collage of the post's own photographs — Japan parcel, rabbit-ear
-       Teletubby, panda newborn, gacha set, mummy panda, water drop bear, the two
-       Monchhichi tins, Care Bears, the seal binder, Peter Rabbit and Dr. Seuss.
-       Same file as og:image and as the home-card thumbnail to add at publish
-       time (see step 4 at the top of this file). It is 4:5, so the hero carries
-       the --portrait modifier that shows the whole frame instead of cropping to
-       560px. Each photo also appears, on its own, further down the post. -->
+  <!-- Cover: a pink lace-and-ribbon collage of the post's own photographs —
+       Japan parcel, rabbit-ear Teletubby, panda newborn, gacha set, mummy panda,
+       water drop bear, the two Monchhichi tins, Care Bears. Same file as
+       og:image and as the home-card thumbnail to add at publish time (see step 4
+       at the top of this file). It is 1200×1270, close to square, so the hero
+       keeps the --portrait modifier: object-fit: contain with no max-height
+       shows the whole frame, borders included, instead of cropping to 560px.
+       Each photo also appears, on its own, further down the post. -->
   <figure class="post__hero post__hero--portrait">
     <img src="../../assets/images/fandom-backlog/00-hero-collage.jpg"
-         alt="An eleven-photo collage on cream: a parcel from Japan with a red Teletubbies plush holding a Tubby Custard cup, a red Teletubbies pouch, a Milka bar and small Sylvanian figures in bags; a red rabbit-ear Teletubby with a white handbag; a Sylvanian panda newborn; a miniature gacha tea set with a cat behind a counter; a mummy-wrapped Sylvanian newborn; a water drop bear in a blue dress on a yellow tricycle inside its box; two heart-shaped Monchhichi tins, pink and red check; two Pop Mart Care Bears and a deer Sylvanian; a binder page of Teletubbies bread seals; The Tale of Peter Rabbit; and Dr. Seuss's Sleep Book"
-         width="1200" height="1500" fetchpriority="high">
+         alt="An eight-photo collage in a pink lace frame on pink gingham, with a big pink ribbon at the top: a parcel from Japan with a red Teletubbies plush holding a Tubby Custard cup, a red Teletubbies pouch, a Milka bar and small Sylvanian figures in bags; a red rabbit-ear Teletubby with a small white handbag; a Sylvanian newborn panda; a Sylvanian miniature gacha tea set with a cat behind a counter, a crate of fruit and two pale blue tables; a mummy-wrapped Sylvanian newborn; a water drop bear in a blue dress on a yellow tricycle inside its display box; two heart-shaped Monchhichi tins, one pink and one red check; and two Pop Mart Care Bears with their cards and a fairy deer Sylvanian"
+         width="1200" height="1270" fetchpriority="high">
   </figure>
 
   <article class="prose">
