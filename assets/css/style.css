@@ -272,6 +272,9 @@ p { margin: 0 0 1.15em; }
   background: var(--cream-deep);
 }
 .post__hero img { width: 100%; max-height: 560px; object-fit: cover; object-position: 50% 30%; }
+/* Portrait cover collages (4:5): show the whole frame instead of the 560px crop */
+.post__hero.post__hero--portrait { max-width: 620px; background: var(--cream); }
+.post__hero.post__hero--portrait img { max-height: none; object-fit: contain; object-position: 50% 50%; }
 
 .series-strip {
   max-width: 900px; margin: 0 auto 42px;
