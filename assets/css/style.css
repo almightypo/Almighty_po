@@ -135,6 +135,7 @@ p { margin: 0 0 1.15em; }
   transition: background 0.18s, color 0.18s, transform 0.18s;
 }
 .site-nav .nav-cta--tip:hover { background: var(--pink); color: #fff; transform: translateY(-1px); }
+.nav-cta__text { white-space: nowrap; }
 .nav-cta__skunk {
   width: 26px; height: 26px; flex: 0 0 26px; border-radius: 50%; object-fit: cover;
   border: 2px solid #fff; box-shadow: 0 1px 3px rgba(70, 45, 30, 0.22); display: block;
@@ -674,9 +675,19 @@ p { margin: 0 0 1.15em; }
   .comments__lead { font-size: 13.5px; }
   .site-footer__grid { grid-template-columns: 1fr; }
   .series-strip { grid-template-columns: repeat(2, 1fr); }
-  .site-nav .nav-cta--tip { padding: 3px; gap: 0; }
-  .site-nav .nav-cta--tip span { display: none; }
-  .nav-cta__skunk { width: 28px; height: 28px; flex-basis: 28px; }
+  .site-nav .nav-cta--tip {
+    padding: 3px 10px 3px 3px; gap: 6px;
+    font-size: 12px; letter-spacing: -0.005em;
+  }
+  .nav-cta__text-long { display: none; }
+  .nav-cta__skunk { width: 24px; height: 24px; flex-basis: 24px; border-width: 1.5px; }
+}
+/* very narrow phones: keep the skunk pill on the same row as All posts / About */
+@media (max-width: 380px) {
+  .site-nav { gap: 4px; }
+  .site-nav a { padding: 6px 8px; font-size: 12.5px; }
+  .site-nav .nav-cta--tip { padding: 3px 8px 3px 3px; gap: 5px; font-size: 11px; }
+  .nav-cta__skunk { width: 22px; height: 22px; flex-basis: 22px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
