@@ -83,8 +83,11 @@
     <nav class="site-nav" aria-label="Main">
       <a href="#gallery">All posts</a>
       <a href="#about">About</a>
-      <!-- SUPPORT SLOT (header): swap href for your Ko-fi / Buy Me a Coffee page. -->
-      <a class="nav-cta" href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Tip jar</a>
+      <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+      <button class="nav-cta nav-cta--tip" type="button" data-tip aria-label="Buy me a Sylvanian skunk — tip jar coming soon">
+        <img class="nav-cta__skunk" src="assets/images/skunk-tip.jpg" alt="" width="26" height="26">
+        <span>Buy me a Sylvanian skunk</span>
+      </button>
     </nav>
   </div>
 </header>
@@ -100,7 +103,7 @@
       <span class="eyebrow">✿ Toy archive · Seoul, Korea</span>
       <h1>Teletubbies, Sylvanian <em>Families</em>,<br>and the thrifty joy of the find.</h1>
       <p class="hero__sub">A shelf tour from Seoul — Teletubbies and Sylvanian Families first, Care Bears, Zanmang Loopy and Esther Bunny close behind: what each one cost in dollars (and won), where in Seoul I found it, and which ones I'd buy again.</p>
-      <p class="hero__note">No random pulls: only the ones I picked, traded for on Karrot or carried home from a Seoul toy shop.</p>
+      <p class="hero__note">Gacha hunts, yes — but the shelf is mostly confirmed finds: picked, traded for on Karrot, or carried home from a Seoul toy shop.</p>
       <p class="hero__doodles" aria-hidden="true">✧ ✦ ✧</p>
     </div>
   </section>
@@ -111,7 +114,6 @@
       <button class="chip" type="button" data-filter="teletubbies" aria-pressed="false">Teletubbies</button>
       <button class="chip" type="button" data-filter="sylvanian" aria-pressed="false">Sylvanian</button>
       <button class="chip" type="button" data-filter="space-molly" aria-pressed="false">Space Molly</button>
-      <button class="chip" type="button" data-filter="chiikawa" aria-pressed="false">Chiikawa</button>
       <button class="chip" type="button" data-filter="korea-limited" aria-pressed="false">Korea Limited</button>
       <button class="chip" type="button" data-filter="haul" aria-pressed="false">Hauls</button>
       <button class="chip" type="button" data-filter="seoul-shops" aria-pressed="false">Seoul Toy Shops</button>
@@ -149,7 +151,7 @@
           <h2 class="card__title"><a href="posts/mangwon-toy-shops/">Toy Shop Hopping in Mangwon: New Gachas, a $5.44 (₩8,000) Goat and a Frog I Left Behind (April 2026)</a></h2>
           <p class="card__excerpt">A picnic by the Han River first, then the prop shops and gacha shops of Mangwon: knitted Teletubbies, a shop of frogs, a Kewpie I have to go back for — and at last a Sylvanian goat at $5.44 (₩8,000).</p>
           <div class="card__meta">
-            <span>May 2026 · 3 min read</span>
+            <span>May 2026 · 4 min read</span>
             <a class="card__more" href="posts/mangwon-toy-shops/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -166,13 +168,13 @@
           <h2 class="card__title"><a href="posts/fandom-backlog/">Fandom Backlog: New Teletubbies, Gacha, Sylvanian and a Monchhichi Keyring (May 2026)</a></h2>
           <p class="card__excerpt">April and May, added up: eleven bread seals still missing, a box of Japan-only Teletubbies a friend carried back, my first Sylvanian miniature gacha, four babies, Pop Mart Care Bears and a Monchhichi keyring at $2.04 (₩3,000) with real Dubai chocolate in a tin.</p>
           <div class="card__meta">
-            <span>May 2026 · 8 min read</span>
+            <span>May 2026 · 9 min read</span>
             <a class="card__more" href="posts/fandom-backlog/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </article>
 
-      <article class="card" data-category="teletubbies haul">
+      <article class="card" data-category="teletubbies haul korea-limited">
         <a class="card__media" href="posts/teletubbies-cu-breads-and-snacks/">
           <img src="assets/images/teletubbies-cu-breads-and-snacks/01-cu-breads-lineup.jpg"
                alt="A flat lay on cream fleece: a purple Tinky Winky sweet potato bread pack, a pink Po berry roll cake pack and a yellow Laa-Laa banana jumbo roll in a clear tray along the top, with a green Ttubby green-apple yopang bag and two small Teletubbies sweet packs below"
@@ -183,13 +185,13 @@
           <h2 class="card__title"><a href="posts/teletubbies-cu-breads-and-snacks/">Teletubbies Snacks &amp; 4 Breads at Korea's CU Convenience Stores (2026, feat. Teletubbies Seals)</a></h2>
           <p class="card__excerpt">A baked tomato ring at $1.16 (₩1,700), four Teletubbies breads at $1.50–$3.40 (₩2,200–₩5,000) and the chocolate milk, with one of 32 emoji seals in almost every bag — and Laa-Laa's banana jumbo roll the best of them.</p>
           <div class="card__meta">
-            <span>Apr 2026 · 5 min read</span>
+            <span>Apr 2026 · 8 min read</span>
             <a class="card__more" href="posts/teletubbies-cu-breads-and-snacks/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </article>
 
-      <article class="card" data-category="teletubbies haul">
+      <article class="card" data-category="teletubbies haul korea-limited">
         <a class="card__media" href="posts/teletubbies-cu-keyrings/">
           <img src="assets/images/teletubbies-cu-keyrings/01-po-keyring.jpg"
                alt="A Teletubbies hologram keyring still in its wrapper: Po in red printed on a small pouch-shaped bag with a silver clasp at the top, on a wooden table, green CU packaging and a carabiner behind it, and 씨유 신상 텔레토비 키링 written across the top in green"
@@ -200,13 +202,13 @@
           <h2 class="card__title"><a href="posts/teletubbies-cu-keyrings/">Teletubbies Keyrings at Korea's CU in 2026: 4 Card Holders, 6 Holograms</a></h2>
           <p class="card__excerpt">Ten keyrings from one convenience store: four card holders at $1.70 (₩2,500) and six holograms at $1.36 (₩2,000), one at random in every pack — and the walk to the back of the box, where Po was waiting.</p>
           <div class="card__meta">
-            <span>Apr 2026 · 5 min read</span>
+            <span>Apr 2026 · 6 min read</span>
             <a class="card__more" href="posts/teletubbies-cu-keyrings/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </article>
 
-      <article class="card" data-category="teletubbies haul">
+      <article class="card" data-category="teletubbies haul korea-limited">
         <a class="card__media" href="posts/teletubbies-cu-cup-tteokbokki-and-dosiraks/">
           <img src="assets/images/teletubbies-cu-cup-tteokbokki-and-dosiraks/11-spaghetti-pack.jpg"
                alt="A hand holding the Teletubbies pomodoro spaghetti lunch pack in a CU aisle, with 씨유 신상 뽀모도로 텔레토비 스파게티 written across the shot in red: a black tray under a printed sleeve with Po on a blue band, the Teletubbies logo and two seal cards"
@@ -223,7 +225,7 @@
         </div>
       </article>
 
-      <article class="card" data-category="teletubbies haul">
+      <article class="card" data-category="teletubbies haul korea-limited">
         <a class="card__media" href="posts/teletubbies-cu-colour-sand/">
           <img src="assets/images/teletubbies-cu-colour-sand/01-cu-shelf.jpg"
                alt="A convenience-store fridge shelf: a Teletubbies Colour Sand in a clear plastic tray with a blue Teletubbies header card, its four fillings showing through the window, beside a 'get coffee' egg sandwich and a purple-wrapped pastry, with an Oreo O's cup and a jelly cup on the shelf behind"
@@ -234,7 +236,7 @@
           <h2 class="card__title"><a href="posts/teletubbies-cu-colour-sand/">Teletubbies Collab Goods Pouring Out of Korea's CU Convenience Stores in 2026</a></h2>
           <p class="card__excerpt">A $2.38 (₩3,500) sandwich with its four fillings stacked in the order of the song — blueberry jam, lettuce, egg mayo, ham, crusts off — and a random seal from thirty-two: mine was number 16, Po crying.</p>
           <div class="card__meta">
-            <span>Mar 2026 · 3 min read</span>
+            <span>Mar 2026 · 6 min read</span>
             <a class="card__more" href="posts/teletubbies-cu-colour-sand/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -249,9 +251,9 @@
         </a>
         <div class="card__body">
           <h2 class="card__title"><a href="posts/sylvanian-bears/">Sylvanian Bears, One by One (the Ones I Own)</a></h2>
-          <p class="card__excerpt">An Aladdin's lamp genie at $2.04 (₩3,000), a panda baby at $1.36 (₩2,000), a polar bear and a rare Melody Osborn at $5.10 (₩7,500) — every one of them secondhand, plus the biscuit bear still on my wish list.</p>
+          <p class="card__excerpt">An Aladdin's lamp genie at $2.04 (₩3,000), a panda baby at $1.36 (₩2,000), a polar bear and a rare Melody Osborne at $5.10 (₩7,500) — every one of them secondhand, plus the biscuit bear still on my wish list.</p>
           <div class="card__meta">
-            <span>Mar 2026 · 4 min read</span>
+            <span>Mar 2026 · 5 min read</span>
             <a class="card__more" href="posts/sylvanian-bears/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -268,7 +270,7 @@
           <h2 class="card__title"><a href="posts/sylvanian-gacha-sets/">Sylvanian Gachas a Baby Can Actually Play With</a></h2>
           <p class="card__excerpt">Four Tarlin capsule series at a Sylvanian baby's scale: a forest kindergarten at $2.04 (¥300) a turn, a tableware collection, three outing pouches and a bakery — then the miniature bathroom a friend sold me for $4.08 (₩6,000).</p>
           <div class="card__meta">
-            <span>Feb 2026 · 5 min read</span>
+            <span>Feb 2026 · 7 min read</span>
             <a class="card__more" href="posts/sylvanian-gacha-sets/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -283,9 +285,9 @@
         </a>
         <div class="card__body">
           <h2 class="card__title"><a href="posts/sylvanian-nose-eye-restoration/">Nose Jobs for $1.36 (₩2,000) Sylvanians, and One Eye Rebuilt</a></h2>
-          <p class="card__excerpt">Four secondhand babies with their noses worn off — a toy poodle, a koala, a bear and a hedgehog — plus Melody Osborn's lost eye, a doll artist's operating table and the $0.68 (₩1,000) Daiso pen that does most of the work. $6.80 (₩10,000) all in.</p>
+          <p class="card__excerpt">Four secondhand babies with their noses worn off — a toy poodle, a koala, a bear and a hedgehog — plus Melody Osborne's lost eye, a doll artist's operating table and the $0.68 (₩1,000) Daiso pen that does most of the work. $6.80 (₩10,000) all in.</p>
           <div class="card__meta">
-            <span>Feb 2026 · 9 min read</span>
+            <span>Feb 2026 · 12 min read</span>
             <a class="card__more" href="posts/sylvanian-nose-eye-restoration/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -299,10 +301,10 @@
           <span class="card__pill">Gacha</span>
         </a>
         <div class="card__body">
-          <h2 class="card__title"><a href="posts/daily-gacha-routine/">Ten Days of $0.70 (₩1,000) Gachas</a></h2>
-          <p class="card__excerpt">One capsule a day from Gukjeon's $0.70 (₩1,000) machines, filmed every morning: a referee frog, a Geto badge, black glasses, a record player, a bread thief, a police chief and one hamster — about $9.50 (₩14,000).</p>
+          <h2 class="card__title"><a href="posts/daily-gacha-routine/">Ten Days of $0.68 (₩1,000) Gachas</a></h2>
+          <p class="card__excerpt">One capsule a day from Gukjeon's $0.68 (₩1,000) machines, filmed every morning: a referee frog, a Geto badge, black glasses, a record player, a bread thief, a police chief and one hamster — about $9.52 (₩14,000).</p>
           <div class="card__meta">
-            <span>Dec 2025 · 9 min read</span>
+            <span>Dec 2025 · 12 min read</span>
             <a class="card__more" href="posts/daily-gacha-routine/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -317,9 +319,9 @@
         </a>
         <div class="card__body">
           <h2 class="card__title"><a href="posts/three-karrot-trades/">3 Karrot Hunts on a Cold Saturday</a></h2>
-          <p class="card__excerpt">A sealed Sylvanian kindergarten duo for $8.80 (₩13,000), the brown rabbit everyone hunts for at $3.40 (₩5,000), and three Monchhichi × Hello Kitty charms for $4.10 (₩6,000) — $16 (₩24,000), in one cold morning.</p>
+          <p class="card__excerpt">A sealed Sylvanian kindergarten duo for $8.84 (₩13,000), the brown rabbit everyone hunts for at $3.40 (₩5,000), and three Monchhichi × Hello Kitty charms for $4.08 (₩6,000) — $16.33 (₩24,000), in one cold morning.</p>
           <div class="card__meta">
-            <span>Dec 2025 · 6 min read</span>
+            <span>Dec 2025 · 10 min read</span>
             <a class="card__more" href="posts/three-karrot-trades/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -336,7 +338,7 @@
           <h2 class="card__title"><a href="posts/teletubbies-thankyou-mart/">Teletubbies for $2.70 (¥390): Seven Things from Thank You Mart</a></h2>
           <p class="card__excerpt">A Japanese chain where every item is $2.70 (¥390): two pouches, a folding mirror, a mini clock, Po's drawer, a bag and a sheet of nail stickers — about $19 (₩28,000), plus the badges I made from the packaging.</p>
           <div class="card__meta">
-            <span>Dec 2025 · 6 min read</span>
+            <span>Dec 2025 · 10 min read</span>
             <a class="card__more" href="posts/teletubbies-thankyou-mart/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -351,9 +353,9 @@
         </a>
         <div class="card__body">
           <h2 class="card__title"><a href="posts/han-chun-tang-choonsik/">Han Chun-tang: Choonsik in a Bathhouse Cap</a></h2>
-          <p class="card__excerpt">Kakao Friends' cat in a Sanrio bathhouse set — $13.10 (₩19,000) on the label, about $9 (the low ₩13,000s) at Lotte Duty Free, and the keyring I left at Busan Station.</p>
+          <p class="card__excerpt">Kakao Friends' cat in a Sanrio bathhouse set — $12.93 (₩19,000) on the label, about $9 (₩13,000 and change) at Lotte Duty Free, and the keyring I left at Busan Station.</p>
           <div class="card__meta">
-            <span>Nov 2025 · 5 min read</span>
+            <span>Nov 2025 · 7 min read</span>
             <a class="card__more" href="posts/han-chun-tang-choonsik/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -368,9 +370,9 @@
         </a>
         <div class="card__body">
           <h2 class="card__title"><a href="posts/teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></h2>
-          <p class="card__excerpt">Korea's first Teletubbies pop-up, seven days in Yeouido: the full MD list with prices, four giants, the MISSHA corner, and the $7.50 (₩10,900) I actually spent.</p>
+          <p class="card__excerpt">Korea's first Teletubbies pop-up, seven days in Yeouido: the full MD list with prices, four giants, the MISSHA corner, and the $7.41 (₩10,900) I actually spent.</p>
           <div class="card__meta">
-            <span>Nov 2025 · 4 min read</span>
+            <span>Nov 2025 · 6 min read</span>
             <a class="card__more" href="posts/teletubbies-popup-seoul/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -387,7 +389,7 @@
           <h2 class="card__title"><a href="posts/gacha-trip-fukuoka/">Nineteen Gachas in Fukuoka, by Ferry</a></h2>
           <p class="card__excerpt">Last year: one overnight ferry, two days in Kyushu, eighteen capsules and a $3.30 (¥500) coin the machine ate — with the official lineup for every series.</p>
           <div class="card__meta">
-            <span>Nov 2025 · 13 min read</span>
+            <span>Nov 2025 · 20 min read</span>
             <a class="card__more" href="posts/gacha-trip-fukuoka/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -396,7 +398,7 @@
       <article class="card" data-category="haul">
         <a class="card__media" href="posts/a-misers-october/">
           <img src="assets/images/a-misers-october/hero.jpg"
-               alt="A shelf of tiny toys: a Mofusand cat in a sheep hood, a Jigger figure, a pink sheep and a white sheep"
+               alt="A shelf of tiny toys: a Mofusand cat in a sheep hood, a Zsiga figure, a pink sheep and a white sheep"
                width="900" height="1429" loading="lazy">
           <span class="card__pill">Haul</span>
         </a>
@@ -404,7 +406,7 @@
           <h2 class="card__title"><a href="posts/a-misers-october/">A Miser's October, Itemised</a></h2>
           <p class="card__excerpt">A penguin in a blueberry, two bread thieves, four fruit cats, one counterfeit Pompompurin and a bag of salt bread — eighteen days of very small purchases, added up.</p>
           <div class="card__meta">
-            <span>Nov 2025 · 9 min read</span>
+            <span>Nov 2025 · 20 min read</span>
             <a class="card__more" href="posts/a-misers-october/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -421,7 +423,7 @@
           <h2 class="card__title"><a href="posts/toymaru/">Toymaru, and the Bread I Bought Instead</a></h2>
           <p class="card__excerpt">A Dongjak-gu toy shop with flocked Pikachus, a rack of Chucky, a pot-bellied E.T. and vintage Teletubbies at $2.04 (₩3,000) — and the reason I walked out with a bag of bread.</p>
           <div class="card__meta">
-            <span>Oct 2025 · 6 min read</span>
+            <span>Oct 2025 · 7 min read</span>
             <a class="card__more" href="posts/toymaru/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -438,7 +440,7 @@
           <h2 class="card__title"><a href="posts/space-molly-journey/">Three Blind Boxes, Eleven Days</a></h2>
           <p class="card__excerpt">An Optimus Prime on a rainbow rug, a wish pulled at the Pop Mart counter, and the artist who made a scary little cat my favourite Molly.</p>
           <div class="card__meta">
-            <span>Oct 2025 · 6 min read</span>
+            <span>Oct 2025 · 8 min read</span>
             <a class="card__more" href="posts/space-molly-journey/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -455,7 +457,7 @@
           <h2 class="card__title"><a href="posts/space-molly-lineup-guide/">MEGA SPACE MOLLY 100%: Series 1–5 Lineup Guide</a></h2>
           <p class="card__excerpt">Nine boxes to a case, 7–10 cm of astronaut, one secret in every 108 — and Series 5's Teletubbies, Ninja Turtles and a hamburger-headed bunny. Every series so far, and what is on my wishlist.</p>
           <div class="card__meta">
-            <span>Updated Dec 2026 · 10 min read</span>
+            <span>Updated Dec 2026 · 12 min read</span>
             <a class="card__more" href="posts/space-molly-lineup-guide/">Read <span aria-hidden="true">→</span></a>
           </div>
         </div>
@@ -497,36 +499,46 @@
             <span class="brand__tag">Teletubbies, Sylvanian &amp; cute collectibles</span>
           </span>
         </div>
-        <p>An independent toy diary from Seoul. Photographs and opinions are mine; Teletubbies, Sylvanian Families, Care Bears, Esther Bunny, Zanmang Loopy, POP MART and Chiikawa belong to their respective owners.</p>
+        <p>An independent toy diary from Seoul. Photographs and opinions are mine; Teletubbies, Sylvanian Families, Care Bears, Esther Bunny, Zanmang Loopy and POP MART belong to their respective owners.</p>
       </div>
       <div>
         <h4>Explore</h4>
         <ul>
           <li><a href="#gallery">All posts</a></li>
-          <li><a href="posts/space-molly-journey/">Three Blind Boxes, Eleven Days</a></li>
-          <li><a href="posts/space-molly-lineup-guide/">Space Molly 100% lineup guide</a></li>
-          <li><a href="posts/toymaru/">Toymaru, and the Bread I Bought Instead</a></li>
-          <li><a href="posts/a-misers-october/">A Miser's October, Itemised</a></li>
-          <li><a href="posts/gacha-trip-fukuoka/">Nineteen Gachas in Fukuoka, by Ferry</a></li>
+          <li><a href="posts/space-molly-lineup-guide/">MEGA SPACE MOLLY 100%: Series 1–5 lineup guide</a></li>
+          <li><a href="posts/teletubbies-cu-breads-and-snacks/">CU Teletubbies snacks and four breads</a></li>
+          <li><a href="posts/teletubbies-cu-cup-tteokbokki-and-dosiraks/">CU Teletubbies cup tteokbokki and dosiraks</a></li>
+          <li><a href="posts/teletubbies-cu-keyrings/">CU Teletubbies card-holder and hologram keyrings</a></li>
+          <li><a href="posts/teletubbies-cu-colour-sand/">CU Teletubbies colour sand and the 32 seals</a></li>
+          <li><a href="posts/sylvanian-old-bears/">Eight old Sylvanian bear families</a></li>
+          <li><a href="posts/sylvanian-bears/">Sylvanian bears, one by one</a></li>
+          <li><a href="posts/mangwon-toy-shops/">Toy shop hopping in Mangwon</a></li>
+          <li><a href="posts/fandom-backlog/">Fandom backlog, May 2026</a></li>
+          <li><a href="posts/sylvanian-gacha-sets/">Sylvanian miniature gacha sets</a></li>
+          <li><a href="posts/sylvanian-nose-eye-restoration/">Nose jobs for $1.36 (₩2,000) Sylvanians</a></li>
+          <li><a href="posts/gacha-trip-fukuoka/">Nineteen gachas in Fukuoka, by ferry</a></li>
+          <li><a href="posts/teletubbies-thankyou-mart/">Teletubbies for $2.70 (¥390) at Thank You Mart</a></li>
           <li><a href="posts/teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></li>
+          <li><a href="posts/three-karrot-trades/">Three Karrot hunts on a cold Saturday</a></li>
+          <li><a href="posts/daily-gacha-routine/">Ten days of $0.68 (₩1,000) gachas</a></li>
           <li><a href="posts/han-chun-tang-choonsik/">Choonsik at Han Chun-tang</a></li>
-          <li><a href="posts/teletubbies-thankyou-mart/">Seven Things from Thank You Mart</a></li>
-          <li><a href="posts/three-karrot-trades/">3 Karrot Hunts on a Cold Saturday</a></li>
-          <li><a href="posts/daily-gacha-routine/">Ten Days of $0.70 (₩1,000) Gachas</a></li>
+          <li><a href="posts/a-misers-october/">A miser’s October, itemised</a></li>
+          <li><a href="posts/toymaru/">Toymaru, and the bread I bought instead</a></li>
+          <li><a href="posts/space-molly-journey/">Three blind boxes, eleven days</a></li>
         </ul>
       </div>
       <div>
         <h4>Say hi</h4>
         <ul>
-          <!-- SUPPORT SLOT (footer): replace both hrefs with your real pages. -->
-          <li><a href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Buy me a coffee</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><button type="button" class="footer-link" data-tip>☕ Buy me a Sylvanian skunk</button></li>
+          <li><a href="https://www.instagram.com/almighty.po/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCO75kiSvI2BGd47Szqoevzg" target="_blank" rel="noopener">YouTube</a></li>
           <li><a href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener">Korean blog (Naver)</a></li>
         </ul>
       </div>
     </div>
     <div class="site-footer__bottom">
-      <span>© <span id="year">2025</span> Almighty Po's Toybox · Made in Seoul</span>
+      <span>© <span id="year">2026</span> Almighty Po's Toybox · Made in Seoul</span>
       <span>Built with plain HTML on GitHub Pages</span>
     </div>
   </div>

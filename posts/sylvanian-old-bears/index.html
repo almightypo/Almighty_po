@@ -73,8 +73,11 @@
     <nav class="site-nav" aria-label="Main">
       <a href="../../#gallery">All posts</a>
       <a href="../../#about">About</a>
-      <!-- SUPPORT SLOT (header): swap href for your Ko-fi / Buy Me a Coffee page. -->
-      <a class="nav-cta" href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Tip jar</a>
+      <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+      <button class="nav-cta nav-cta--tip" type="button" data-tip aria-label="Buy me a Sylvanian skunk — tip jar coming soon">
+        <img class="nav-cta__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="26" height="26">
+        <span>Buy me a Sylvanian skunk</span>
+      </button>
     </nav>
   </div>
 </header>
@@ -94,8 +97,8 @@
       <span>By Almighty Po</span><span class="dot">·</span>
       <span>Seoul</span><span class="dot">·</span>
       <time datetime="2026-03-11">11 March 2026</time><span class="dot">·</span>
-      <span>3 min read</span>
-      <span class="tagline tagline--alt">Written this March — 2026</span>
+      <span>3 min read</span><span class="dot">·</span>
+      <span class="tagline tagline--alt">Written in March 2026</span>
     </div>
   </header>
 
@@ -143,7 +146,7 @@
 
     <p>A proper brown bear family. Chocolate-cookie colour. So that makes three colours of old Sylvanian bear with the teardrop muzzle. I think the grey Bearbury's pink nose makes it the cutest of the three.</p>
 
-    <p>They must cost a fortune... I am only saying they are pretty. I am not saying I would buy one. Hmph. I am a cheapskate, so I only buy the cheap ones.</p>
+    <p>They must cost a fortune... I am only saying they are pretty. I am not saying I would buy one. Hmph. I am a miser, so I only buy the cheap ones.</p>
 
     <h2>Evergreen</h2>
 
@@ -212,12 +215,12 @@
       <img src="../../assets/images/sylvanian-old-bears/my-four-bears.jpg"
            alt="Four Sylvanian bear babies lined up on cream fleece: a black-and-white panda, a white polar bear in an orange romper with a lace collar, a cream bear in a green Peter Pan tunic and a teal hat, and a beige bear in red with a lace collar"
            width="900" height="600" loading="lazy">
-      <figcaption>My four, left to right: the Pookie panda, the new polar bear, the Aladdin's lamp genie in the Peter Pan outfit I borrowed for her, and Melody Osborn in red.</figcaption>
+      <figcaption>My four, left to right: the Pookie panda, the new polar bear, the Aladdin's lamp genie in the Peter Pan outfit I borrowed for her, and Melody Osborne in red.</figcaption>
     </figure>
 
-    <p>So that is four Sylvanian bears, one of each kind. The last of them, Melody Osborn, is an old Sylvanian herself, from a family with a long history!</p>
+    <p>So that is four Sylvanian bears, one of each kind. The last of them, Melody Osborne, is an old Sylvanian herself, from a family with a long history!</p>
 
-    <p>If you want to meet the bears I do have properly, here is <a href="https://blog.naver.com/almightypo/224200429146" target="_blank" rel="noopener">the post about them</a> (in Korean).</p>
+    <p>If you want to meet the bears I do have properly, here is <a href="../sylvanian-bears/">the post about them</a>.</p>
 
     <p>Be happy, everyone ♡</p>
 
@@ -240,10 +243,11 @@
         <p class="support__title">Useful? Leave a tip.</p>
         <p class="support__text">This old-bear tour stays free and ad-light thanks to readers. If it sent you looking for a Timbertop on a secondhand app, a coffee goes a long way.</p>
         <div class="support__buttons">
-          <!-- SUPPORT SLOT: replace this href with your Ko-fi page (e.g. https://ko-fi.com/almightypo). -->
-          <a class="support-btn" href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Buy me a coffee</a>
-          <!-- Optional second slot: Buy Me a Coffee / PayPal. Delete if unused. -->
-          <a class="support-btn support-btn--ghost" href="https://www.buymeacoffee.com/" target="_blank" rel="noopener">♡ Buy Me a Coffee</a>
+          <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+          <button class="support-btn" type="button" data-tip>
+            <img class="support-btn__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="24" height="24">
+            Buy me a Sylvanian skunk
+          </button>
         </div>
       </div>
 
@@ -313,23 +317,34 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="../../#gallery">All posts</a></li>
-          <li><a href="../../posts/space-molly-journey/">Three Blind Boxes, Eleven Days</a></li>
-          <li><a href="../../posts/space-molly-lineup-guide/">Space Molly 100% lineup guide</a></li>
-          <li><a href="../../posts/toymaru/">Toymaru, and the Bread I Bought Instead</a></li>
-          <li><a href="../../posts/a-misers-october/">A Miser's October, Itemised</a></li>
-          <li><a href="../../posts/gacha-trip-fukuoka/">Nineteen Gachas in Fukuoka, by Ferry</a></li>
+          <li><a href="../../posts/space-molly-lineup-guide/">MEGA SPACE MOLLY 100%: Series 1–5 lineup guide</a></li>
+          <li><a href="../../posts/teletubbies-cu-breads-and-snacks/">CU Teletubbies snacks and four breads</a></li>
+          <li><a href="../../posts/teletubbies-cu-cup-tteokbokki-and-dosiraks/">CU Teletubbies cup tteokbokki and dosiraks</a></li>
+          <li><a href="../../posts/teletubbies-cu-keyrings/">CU Teletubbies card-holder and hologram keyrings</a></li>
+          <li><a href="../../posts/teletubbies-cu-colour-sand/">CU Teletubbies colour sand and the 32 seals</a></li>
+          <li><a href="../../posts/sylvanian-old-bears/">Eight old Sylvanian bear families</a></li>
+          <li><a href="../../posts/sylvanian-bears/">Sylvanian bears, one by one</a></li>
+          <li><a href="../../posts/mangwon-toy-shops/">Toy shop hopping in Mangwon</a></li>
+          <li><a href="../../posts/fandom-backlog/">Fandom backlog, May 2026</a></li>
+          <li><a href="../../posts/sylvanian-gacha-sets/">Sylvanian miniature gacha sets</a></li>
+          <li><a href="../../posts/sylvanian-nose-eye-restoration/">Nose jobs for $1.36 (₩2,000) Sylvanians</a></li>
+          <li><a href="../../posts/gacha-trip-fukuoka/">Nineteen gachas in Fukuoka, by ferry</a></li>
+          <li><a href="../../posts/teletubbies-thankyou-mart/">Teletubbies for $2.70 (¥390) at Thank You Mart</a></li>
           <li><a href="../../posts/teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></li>
+          <li><a href="../../posts/three-karrot-trades/">Three Karrot hunts on a cold Saturday</a></li>
+          <li><a href="../../posts/daily-gacha-routine/">Ten days of $0.68 (₩1,000) gachas</a></li>
           <li><a href="../../posts/han-chun-tang-choonsik/">Choonsik at Han Chun-tang</a></li>
-          <li><a href="../../posts/teletubbies-thankyou-mart/">Seven Things from Thank You Mart</a></li>
-          <li><a href="../../posts/three-karrot-trades/">3 Karrot Hunts on a Cold Saturday</a></li>
-          <li><a href="../../posts/daily-gacha-routine/">Ten Days of $0.68 (₩1,000) Gachas</a></li>
+          <li><a href="../../posts/a-misers-october/">A miser’s October, itemised</a></li>
+          <li><a href="../../posts/toymaru/">Toymaru, and the bread I bought instead</a></li>
+          <li><a href="../../posts/space-molly-journey/">Three blind boxes, eleven days</a></li>
         </ul>
       </div>
       <div>
         <h4>Say hi</h4>
         <ul>
-          <li><a href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Buy me a coffee</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><button type="button" class="footer-link" data-tip>☕ Buy me a Sylvanian skunk</button></li>
+          <li><a href="https://www.instagram.com/almighty.po/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCO75kiSvI2BGd47Szqoevzg" target="_blank" rel="noopener">YouTube</a></li>
           <li><a href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener">Korean blog (Naver)</a></li>
         </ul>
       </div>

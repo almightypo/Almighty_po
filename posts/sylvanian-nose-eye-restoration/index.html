@@ -71,8 +71,11 @@
     <nav class="site-nav" aria-label="Main">
       <a href="../../#gallery">All posts</a>
       <a href="../../#about">About</a>
-      <!-- SUPPORT SLOT (header): swap href for your Ko-fi / Buy Me a Coffee page. -->
-      <a class="nav-cta" href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Tip jar</a>
+      <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+      <button class="nav-cta nav-cta--tip" type="button" data-tip aria-label="Buy me a Sylvanian skunk — tip jar coming soon">
+        <img class="nav-cta__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="26" height="26">
+        <span>Buy me a Sylvanian skunk</span>
+      </button>
     </nav>
   </div>
 </header>
@@ -92,8 +95,8 @@
       <span>By Almighty Po</span><span class="dot">·</span>
       <span>Seoul</span><span class="dot">·</span>
       <time datetime="2026-02-26">26 February 2026</time><span class="dot">·</span>
-      <span>9 min read</span>
-      <span class="tagline tagline--alt">Written this February — 2026</span>
+      <span>12 min read</span><span class="dot">·</span>
+      <span class="tagline tagline--alt">Written in February 2026</span>
     </div>
   </header>
 
@@ -332,7 +335,7 @@
       <img src="../../assets/images/sylvanian-nose-eye-restoration/lineup-maileyparlor.jpg"
            alt="Official Qualia poster on a red gingham ground: a flocked brown bear hugging a butter sandwich cookie with a bow, and below it four more bears with a pretzel, a strawberry jam heart, colourful chocolate buttons and chocolate chips, with the price 400 yen and all five types marked"
            width="800" height="930" loading="lazy">
-      <figcaption><span class="chart__tag">maileyparlor · all five</span>The official line-up, from Qualia: butter sandwich, pretzel, strawberry jam, colourful chocolate and chocolate chip. About $2.70 (¥400, about ₩4,000) a turn, five designs, about 50 mm tall and flocked all over. (Official product image, Qualia.)</figcaption>
+      <figcaption><span class="chart__tag">maileyparlor · all five</span>The official line-up, from Qualia: butter sandwich, pretzel, strawberry jam, colourful chocolate and chocolate chip. About $2.70 (¥400 / ≈₩4,000) a turn, five designs, about 50 mm tall and flocked all over. (Official product image, Qualia.)</figcaption>
     </figure>
 
     <p>The nose technique is not only for Sylvanians. This month's other patients came from the maileyparlor capsule series — the cookie bears, five of them, each clutching a different biscuit. Their noses are small, soft and slightly ambiguous, the kind that disappears in a photograph, which on a bear holding a biscuit is a shame. Two passes with the same pen and they read properly at arm's length.</p>
@@ -341,7 +344,7 @@
       <img src="../../assets/images/sylvanian-nose-eye-restoration/maileyparlor-poster-photo.jpg"
            alt="A photograph of the same maileyparlor gacha poster as it hangs in a machine hall, the five bears and the 400 yen price visible, the print slightly washed out by the light"
            width="900" height="890" loading="lazy">
-      <figcaption>The poster on the machine, photographed the day I pulled. Same five bears, same $2.70 (¥400, about ₩4,000).</figcaption>
+      <figcaption>The poster on the machine, photographed the day I pulled. Same five bears, same $2.70 (¥400 / ≈₩4,000).</figcaption>
     </figure>
 
     <div class="pair">
@@ -359,7 +362,7 @@
       </figure>
     </div>
 
-    <p>$2.70 (¥400, about ₩4,000) a turn at this winter's rates. A capsule of this quality for the price of a couple of bus fares remains the best-value corner of this entire hobby, and I will hear no argument.</p>
+    <p>$2.70 (¥400 / ≈₩4,000) a turn at this winter's rates. A capsule of this quality for the price of a couple of bus fares remains the best-value corner of this entire hobby, and I will hear no argument.</p>
 
     <h2>The pen, and the rules</h2>
 
@@ -414,7 +417,7 @@
       </table>
     </div>
 
-    <p class="muted">Dollars at about ₩1,470 to the dollar, as this winter, with the won in brackets. The eye surgery was a gift and is not in the total; the cookie bears were $2.70 (¥400, about ₩4,000) a turn in Japan at this winter's rates — and were bought there, not here. None of this counts petrol, tape, or the ethanol I already owned.</p>
+    <p class="muted">Dollars at about ₩1,470 to the dollar, at this winter's rate, with the won in brackets. The eye surgery was a gift and is not in the total; the cookie bears were $2.70 (¥400 / ≈₩4,000) a turn in Japan at this winter's rates — and were bought there, not here. None of this counts petrol, tape, or the ethanol I already owned.</p>
 
     <h2>Closing the clinic</h2>
 
@@ -443,10 +446,11 @@
         <p class="support__title">Useful? Leave a tip.</p>
         <p class="support__text">This guide stays free and ad-light thanks to readers. If it saved you a nose, a coffee goes a long way.</p>
         <div class="support__buttons">
-          <!-- SUPPORT SLOT: replace this href with your Ko-fi page (e.g. https://ko-fi.com/almightypo). -->
-          <a class="support-btn" href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Buy me a coffee</a>
-          <!-- Optional second slot: Buy Me a Coffee / PayPal. Delete if unused. -->
-          <a class="support-btn support-btn--ghost" href="https://www.buymeacoffee.com/" target="_blank" rel="noopener">♡ Buy Me a Coffee</a>
+          <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+          <button class="support-btn" type="button" data-tip>
+            <img class="support-btn__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="24" height="24">
+            Buy me a Sylvanian skunk
+          </button>
         </div>
       </div>
 
@@ -516,23 +520,34 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="../../#gallery">All posts</a></li>
-          <li><a href="../space-molly-journey/">Three Blind Boxes, Eleven Days</a></li>
-          <li><a href="../space-molly-lineup-guide/">Space Molly 100% lineup guide</a></li>
-          <li><a href="../toymaru/">Toymaru, and the Bread I Bought Instead</a></li>
-          <li><a href="../a-misers-october/">A Miser's October, Itemised</a></li>
-          <li><a href="../gacha-trip-fukuoka/">Nineteen Gachas in Fukuoka, by Ferry</a></li>
-          <li><a href="../teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></li>
-          <li><a href="../han-chun-tang-choonsik/">Choonsik at Han Chun-tang</a></li>
-          <li><a href="../teletubbies-thankyou-mart/">Seven Things from Thank You Mart</a></li>
-          <li><a href="../three-karrot-trades/">3 Karrot Hunts on a Cold Saturday</a></li>
-          <li><a href="../daily-gacha-routine/">Ten Days of $0.70 (₩1,000) Gachas</a></li>
+          <li><a href="../../posts/space-molly-lineup-guide/">MEGA SPACE MOLLY 100%: Series 1–5 lineup guide</a></li>
+          <li><a href="../../posts/teletubbies-cu-breads-and-snacks/">CU Teletubbies snacks and four breads</a></li>
+          <li><a href="../../posts/teletubbies-cu-cup-tteokbokki-and-dosiraks/">CU Teletubbies cup tteokbokki and dosiraks</a></li>
+          <li><a href="../../posts/teletubbies-cu-keyrings/">CU Teletubbies card-holder and hologram keyrings</a></li>
+          <li><a href="../../posts/teletubbies-cu-colour-sand/">CU Teletubbies colour sand and the 32 seals</a></li>
+          <li><a href="../../posts/sylvanian-old-bears/">Eight old Sylvanian bear families</a></li>
+          <li><a href="../../posts/sylvanian-bears/">Sylvanian bears, one by one</a></li>
+          <li><a href="../../posts/mangwon-toy-shops/">Toy shop hopping in Mangwon</a></li>
+          <li><a href="../../posts/fandom-backlog/">Fandom backlog, May 2026</a></li>
+          <li><a href="../../posts/sylvanian-gacha-sets/">Sylvanian miniature gacha sets</a></li>
+          <li><a href="../../posts/sylvanian-nose-eye-restoration/">Nose jobs for $1.36 (₩2,000) Sylvanians</a></li>
+          <li><a href="../../posts/gacha-trip-fukuoka/">Nineteen gachas in Fukuoka, by ferry</a></li>
+          <li><a href="../../posts/teletubbies-thankyou-mart/">Teletubbies for $2.70 (¥390) at Thank You Mart</a></li>
+          <li><a href="../../posts/teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></li>
+          <li><a href="../../posts/three-karrot-trades/">Three Karrot hunts on a cold Saturday</a></li>
+          <li><a href="../../posts/daily-gacha-routine/">Ten days of $0.68 (₩1,000) gachas</a></li>
+          <li><a href="../../posts/han-chun-tang-choonsik/">Choonsik at Han Chun-tang</a></li>
+          <li><a href="../../posts/a-misers-october/">A miser’s October, itemised</a></li>
+          <li><a href="../../posts/toymaru/">Toymaru, and the bread I bought instead</a></li>
+          <li><a href="../../posts/space-molly-journey/">Three blind boxes, eleven days</a></li>
         </ul>
       </div>
       <div>
         <h4>Say hi</h4>
         <ul>
-          <li><a href="https://ko-fi.com/" target="_blank" rel="noopener">☕ Buy me a coffee</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><button type="button" class="footer-link" data-tip>☕ Buy me a Sylvanian skunk</button></li>
+          <li><a href="https://www.instagram.com/almighty.po/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCO75kiSvI2BGd47Szqoevzg" target="_blank" rel="noopener">YouTube</a></li>
           <li><a href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener">Korean blog (Naver)</a></li>
         </ul>
       </div>

@@ -1,10 +1,76 @@
-/* Almighty Po's Toybox — small helpers: category filter, footer year, floating comments jump. */
+/* Almighty Po's Toybox — small helpers: category filter, footer year, floating comments jump,
+   "tip jar coming soon" note. */
 (function () {
   'use strict';
 
   /* ---------- footer year ---------- */
   var yearEl = document.getElementById('year');
   if (yearEl) { yearEl.textContent = String(new Date().getFullYear()); }
+
+  /* ---------- tip jar: no Ko-fi account yet, so say so nicely ---------- */
+  (function () {
+    var triggers = document.querySelectorAll('[data-tip]');
+    if (!triggers.length) { return; }
+
+    var skunkSrc = '';
+    var firstImg = document.querySelector('[data-tip] img');
+    if (firstImg) { skunkSrc = firstImg.getAttribute('src'); }
+
+    var modal = null;
+    var lastFocus = null;
+
+    function build() {
+      var wrap = document.createElement('div');
+      wrap.className = 'tip-modal';
+      wrap.setAttribute('role', 'dialog');
+      wrap.setAttribute('aria-modal', 'true');
+      wrap.setAttribute('aria-labelledby', 'tip-modal-title');
+      wrap.hidden = true;
+      wrap.innerHTML =
+        '<div class="tip-modal__backdrop" data-tip-close></div>' +
+        '<div class="tip-modal__card">' +
+          (skunkSrc ? '<img class="tip-modal__skunk" src="' + skunkSrc + '" alt="A Sylvanian baby skunk in a blue romper" width="88" height="88">' : '') +
+          '<h2 class="tip-modal__title" id="tip-modal-title">Tip jar coming soon!</h2>' +
+          '<p class="tip-modal__text">I have not set up the Ko-fi account yet — thank you for visiting. ' +
+            'Say hi on <a href="https://www.instagram.com/almighty.po/" target="_blank" rel="noopener">Instagram</a> or ' +
+            '<a href="https://www.youtube.com/channel/UCO75kiSvI2BGd47Szqoevzg" target="_blank" rel="noopener">YouTube</a> in the meantime!</p>' +
+          '<button class="tip-modal__close" type="button" data-tip-close>Close</button>' +
+        '</div>';
+      document.body.appendChild(wrap);
+
+      wrap.addEventListener('click', function (event) {
+        if (event.target.hasAttribute('data-tip-close')) { close(); }
+      });
+      return wrap;
+    }
+
+    function open() {
+      if (!modal) { modal = build(); }
+      lastFocus = document.activeElement;
+      modal.hidden = false;
+      var closeBtn = modal.querySelector('.tip-modal__close');
+      if (closeBtn) { closeBtn.focus(); }
+      document.body.style.overflow = 'hidden';
+    }
+
+    function close() {
+      if (!modal || modal.hidden) { return; }
+      modal.hidden = true;
+      document.body.style.overflow = '';
+      if (lastFocus && lastFocus.focus) { lastFocus.focus(); }
+    }
+
+    Array.prototype.forEach.call(triggers, function (trigger) {
+      trigger.addEventListener('click', function (event) {
+        event.preventDefault();
+        open();
+      });
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape') { close(); }
+    });
+  })();
 
   /* ---------- floating "♥ · Comments" jump (post pages only) ---------- */
   /* Post pages carry a Giscus block in <section class="comments">. Home and 404 do not,
@@ -78,7 +144,6 @@
     teletubbies: 'No Teletubbies posts under this filter yet — hard to believe, given the shelf.',
     'space-molly': 'No Space Molly posts yet. They are coming — the shelf is full, the writing is slow.',
     sylvanian: 'Sylvanian shelves are still being dusted. First tour coming soon.',
-    chiikawa: 'Chiikawa is on the desk, not yet on the page. Coming soon.',
     'korea-limited': 'Korea-only releases are being photographed. Coming soon.',
     haul: 'No hauls yet. The next one is already in a paper bag somewhere.',
     'seoul-shops': 'More shop visits are on the way. Next time I will actually buy something.'
