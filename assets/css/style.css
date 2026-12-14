@@ -627,12 +627,19 @@ p { margin: 0 0 1.15em; }
   font-family: var(--sans); font-size: 14px; color: var(--ink-soft);
   cursor: pointer; text-align: left;
 }
-.footer-link__skunk {
+.footer-link__skunk,
+.footer-link__icon {
   width: 20px; height: 20px; flex: 0 0 20px;
   border-radius: 50%; object-fit: cover;
   border: 1.5px solid #fff; box-shadow: 0 1px 3px rgba(70, 45, 30, 0.22);
   display: block;
 }
+/* the Say hi links line up with the tip button: same inline-flex, same 20px icon */
+.site-footer li a.footer-link {
+  display: inline-flex; align-items: center; gap: 6px; vertical-align: middle;
+  text-decoration: none;
+}
+.site-footer li a.footer-link:hover { color: var(--pink-deep); text-decoration: underline; }
 .site-footer .footer-link:hover { color: var(--pink-deep); }
 .site-footer__brand { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; }
 .site-footer__bottom {
