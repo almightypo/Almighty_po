@@ -248,7 +248,7 @@ p { margin: 0 0 1.15em; }
   box-shadow: var(--shadow-sm);
 }
 .card__body { display: flex; flex-direction: column; flex: 1; padding: 20px 21px 22px; }
-.card__title { font-size: 21px; margin-bottom: 8px; }
+.card__title { font-size: 21px; margin-bottom: 8px; text-wrap: balance; }
 .card__title a { color: var(--ink); }
 .card__title a:hover { color: var(--pink-deep); }
 .card__excerpt { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 16px; }
@@ -273,7 +273,11 @@ p { margin: 0 0 1.15em; }
   font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
   color: var(--pink-deep); font-weight: 600; margin-bottom: 14px;
 }
-.post__title { font-size: clamp(2rem, 4.6vw, 3.05rem); letter-spacing: -0.02em; margin-bottom: 16px; }
+.post__title {
+  font-size: clamp(2rem, 4.6vw, 3.05rem); letter-spacing: -0.02em; margin-bottom: 16px;
+  /* break long titles into even lines instead of leaving one word alone */
+  text-wrap: balance;
+}
 .post__dek { font-size: 18px; color: var(--ink-soft); max-width: 620px; margin: 0 auto 18px; }
 .post__meta {
   display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: center;
@@ -326,6 +330,8 @@ p { margin: 0 0 1.15em; }
 .prose li::marker { color: var(--pink); }
 .prose strong { font-weight: 600; }
 .prose em { font-style: italic; }
+/* a long URL in a post (a wiki link, a shop page) wraps instead of pushing the page sideways */
+.prose a { overflow-wrap: anywhere; }
 
 .prose blockquote {
   margin: 2em 0;
@@ -696,6 +702,12 @@ p { margin: 0 0 1.15em; }
   .nav-cta__text-long { display: none; }
   .nav-cta__skunk { width: 24px; height: 24px; flex-basis: 24px; border-width: 1.5px; }
 }
+/* phone portrait: a touch smaller so a long post title settles into even lines
+   instead of pushing its last word onto a line of its own */
+@media (max-width: 430px) {
+  .post__title { font-size: 1.75rem; }
+}
+
 /* very narrow phones: keep the skunk pill on the same row as All posts / About */
 @media (max-width: 380px) {
   .site-nav { gap: 4px; }
