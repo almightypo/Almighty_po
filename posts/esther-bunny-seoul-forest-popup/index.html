@@ -3,25 +3,6 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- ============================================================================
-     DRAFT — NOT PUBLISHED, NOT INDEXED.
-     This page lives at drafts/esther-bunny-seoul-forest-popup/ on purpose.
-     It is deliberately absent from index.html, sitemap.xml and every footer.
-
-     TO PUBLISH LATER:
-       1. Move this folder to posts/esther-bunny-seoul-forest-popup/
-          (assets/images/esther-bunny-seoul-forest-popup/ already sits where a
-          published post expects its photos — no image paths change).
-       2. In this file, change every "../../posts/" to "../" (three links in
-          "Keep reading", eleven in the footer's Explore list).
-       3. Delete the robots noindex line below.
-       4. Add one <article class="card" data-category="seoul-shops haul"> to
-          index.html, using assets/images/esther-bunny-seoul-forest-popup/00-hero-giant-esther-bunny.jpg
-          as the home-card thumbnail (the same image as og:image and the hero).
-          It is 3:4, so a 4:5 card frame crops a little from the left and right
-          and leaves the bunny whole. Then add one <url> to sitemap.xml.
-     ============================================================================ -->
-<meta name="robots" content="noindex, nofollow">
 <title>A Whole Building of Esther Bunny: Teumgyul Flagship, Seoul Forest (July 2026) — Almighty Po's Toybox</title>
 <meta name="description" content="The Esther Bunny pop-up at Teumgyul in Seoul Forest, July 2026: a free raffle at the door, comics on the walls, figures on B1 and 1F, a $12.24 (₩18,000) eco bag, and a purple mirror room on the third floor.">
 <meta name="author" content="Almighty Po">
@@ -46,7 +27,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/style.css">
 
-<!-- Google tag (gtag.js) — GA4 Measurement ID G-EQ1R5E0JH7 (drafts carry it like posts; remove if you would rather not see draft traffic) -->
+<!-- Google tag (gtag.js) — GA4 Measurement ID G-EQ1R5E0JH7 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQ1R5E0JH7"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -71,7 +52,7 @@
   "description": "July 2026 at the Esther Bunny pop-up in Seoul Forest: a free raffle at the door, comics on the walls, figures on B1 and 1F, a $12.24 (₩18,000) eco bag, and a purple mirror room on the third floor.",
   "image": "https://almightypo.github.io/Almighty_po/assets/images/esther-bunny-seoul-forest-popup/00-hero-giant-esther-bunny.jpg",
   "datePublished": "2026-07-22",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-16",
   "author": { "@type": "Person", "name": "Almighty Po" },
   "publisher": { "@type": "Person", "name": "Almighty Po" },
   "mainEntityOfPage": "https://almightypo.github.io/Almighty_po/posts/esther-bunny-seoul-forest-popup/"
@@ -93,8 +74,6 @@
     <nav class="site-nav" aria-label="Main">
       <a href="../../#gallery">All posts</a>
       <a href="../../#about">About</a>
-      <!-- SUPPORT SLOT (header): swap href for your Ko-fi / Buy Me a Coffee page. -->
-      <a class="nav-cta" href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Tip jar</a>
     </nav>
   </div>
 </header>
@@ -114,17 +93,15 @@
       <span>By Almighty Po</span><span class="dot">·</span>
       <span>Seoul</span><span class="dot">·</span>
       <time datetime="2026-07-22">22 July 2026</time><span class="dot">·</span>
-      <span>5 min read</span>
+      <span>5 min read</span><span class="dot">·</span>
       <span class="tagline tagline--alt">Written in July 2026</span>
-      <span class="tagline">Draft — not published</span>
     </div>
   </header>
 
   <!-- Cover: the giant Esther Bunny up on the balcony, in the same shot as the
        red brick and the sky. Same file as og:image and as the home-card
-       thumbnail to add at publish time (see step 4 at the top of this file).
-       It is 3:4, so the --portrait modifier shows the whole frame instead of
-       cropping it to 560px. The photo is not repeated in the post. -->
+       thumbnail. It is 3:4, so the --portrait modifier shows the whole frame
+       instead of cropping it to 560px. The photo is not repeated in the post. -->
   <figure class="post__hero post__hero--portrait">
     <img src="../../assets/images/esther-bunny-seoul-forest-popup/00-hero-giant-esther-bunny.jpg"
          alt="A giant tanned Esther Bunny with pink bows and black-rimmed glasses, in a black and pink outfit, standing behind the glass rail of a balcony on a red-brick building, with a blue summer sky behind it"
@@ -418,10 +395,11 @@
         <p class="support__title">Useful? Leave a tip.</p>
         <p class="support__text">This toy diary stays free and ad-light thanks to readers. If it saves you a wasted trip to a sold-out machine, a coffee goes a long way.</p>
         <div class="support__buttons">
-          <!-- SUPPORT SLOT: replace this href with your Ko-fi page (e.g. https://ko-fi.com/almightypo). -->
-          <a class="support-btn" href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Buy me a coffee</a>
-          <!-- Optional second slot: Buy Me a Coffee / PayPal. Delete if unused. -->
-          <a class="support-btn support-btn--ghost" href="https://www.buymeacoffee.com/" target="_blank" rel="noopener">♡ Buy Me a Coffee</a>
+          <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+          <button class="support-btn" type="button" data-tip>
+            <img class="support-btn__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="24" height="24">
+            Buy me a Sylvanian skunk
+          </button>
         </div>
       </div>
 
@@ -498,24 +476,37 @@
         <h4>Explore</h4>
         <ul>
           <li><a href="../../#gallery">All posts</a></li>
-          <li><a href="../../posts/space-molly-journey/">Three Blind Boxes, Eleven Days</a></li>
-          <li><a href="../../posts/space-molly-lineup-guide/">Space Molly 100% lineup guide</a></li>
-          <li><a href="../../posts/toymaru/">Toymaru, and the Bread I Bought Instead</a></li>
-          <li><a href="../../posts/a-misers-october/">A Miser's October, Itemised</a></li>
-          <li><a href="../../posts/gacha-trip-fukuoka/">Nineteen Gachas in Fukuoka, by Ferry</a></li>
+          <li><a href="../../posts/sylvanian-collection-log/">Sylvanian collection log, May–July 2026</a></li>
+          <li><a href="../../posts/esther-bunny-seoul-forest-popup/">Esther Bunny at Teumgyul, Seoul Forest</a></li>
+          <li><a href="../../posts/space-molly-lineup-guide/">MEGA SPACE MOLLY 100%: Series 1–5 lineup guide</a></li>
+          <li><a href="../../posts/teletubbies-cu-breads-and-snacks/">CU Teletubbies snacks and four breads</a></li>
+          <li><a href="../../posts/teletubbies-cu-cup-tteokbokki-and-dosiraks/">CU Teletubbies cup tteokbokki and dosiraks</a></li>
+          <li><a href="../../posts/teletubbies-cu-keyrings/">CU Teletubbies card-holder and hologram keyrings</a></li>
+          <li><a href="../../posts/teletubbies-cu-colour-sand/">CU Teletubbies colour sand and the 32 seals</a></li>
+          <li><a href="../../posts/sylvanian-old-bears/">Eight old Sylvanian bear families</a></li>
+          <li><a href="../../posts/sylvanian-bears/">Sylvanian bears, one by one</a></li>
+          <li><a href="../../posts/mangwon-toy-shops/">Toy shop hopping in Mangwon</a></li>
+          <li><a href="../../posts/fandom-backlog/">Fandom backlog, May 2026</a></li>
+          <li><a href="../../posts/sylvanian-gacha-sets/">Sylvanian miniature gacha sets</a></li>
+          <li><a href="../../posts/sylvanian-nose-eye-restoration/">Nose jobs for $1.36 (₩2,000) Sylvanians</a></li>
+          <li><a href="../../posts/gacha-trip-fukuoka/">Nineteen gachas in Fukuoka, by ferry</a></li>
+          <li><a href="../../posts/teletubbies-thankyou-mart/">Teletubbies for $2.70 (¥390) at Thank You Mart</a></li>
           <li><a href="../../posts/teletubbies-popup-seoul/">Teletubbies at The Hyundai Seoul</a></li>
+          <li><a href="../../posts/three-karrot-trades/">Three Karrot hunts on a cold Saturday</a></li>
+          <li><a href="../../posts/daily-gacha-routine/">Ten days of $0.68 (₩1,000) gachas</a></li>
           <li><a href="../../posts/han-chun-tang-choonsik/">Choonsik at Han Chun-tang</a></li>
-          <li><a href="../../posts/teletubbies-thankyou-mart/">Seven Things from Thank You Mart</a></li>
-          <li><a href="../../posts/three-karrot-trades/">3 Karrot Hunts on a Cold Saturday</a></li>
-          <li><a href="../../posts/daily-gacha-routine/">Ten Days of ₩1,000 ($0.70) Gachas</a></li>
+          <li><a href="../../posts/a-misers-october/">A miser’s October, itemised</a></li>
+          <li><a href="../../posts/toymaru/">Toymaru, and the bread I bought instead</a></li>
+          <li><a href="../../posts/space-molly-journey/">Three blind boxes, eleven days</a></li>
         </ul>
       </div>
       <div>
         <h4>Say hi</h4>
         <ul>
-          <li><a href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Buy me a coffee</a></li>
-          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener">Korean blog (Naver)</a></li>
+          <li><button type="button" class="footer-link" data-tip><img class="footer-link__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="20" height="20"> Buy me a Sylvanian skunk</button></li>
+          <li><a class="footer-link" href="https://www.instagram.com/almighty.po/" target="_blank" rel="noopener"><img class="footer-link__icon" src="../../assets/images/sns-instagram.jpg" alt="" width="20" height="20"> Instagram</a></li>
+          <li><a class="footer-link" href="https://www.youtube.com/channel/UCO75kiSvI2BGd47Szqoevzg" target="_blank" rel="noopener"><img class="footer-link__icon" src="../../assets/images/sns-youtube.jpg" alt="" width="20" height="20"> YouTube</a></li>
+          <li><a class="footer-link" href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener"><img class="footer-link__icon" src="../../assets/images/sns-naver.jpg" alt="" width="20" height="20"> Korean blog (Naver)</a></li>
         </ul>
       </div>
     </div>
