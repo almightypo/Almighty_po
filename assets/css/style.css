@@ -461,6 +461,23 @@ p { margin: 0 0 1.15em; }
 }
 .support__title { font-family: var(--serif); font-size: 23px; margin-bottom: 6px; }
 .support__text { font-size: 14.5px; color: var(--ink-soft); max-width: 460px; margin: 0 auto 18px; }
+/* skunk fund: goal lines + pastel pink progress bar */
+.support__goal { max-width: 380px; margin: 0 auto 20px; }
+.support__goal-stats { margin: 0 0 11px; font-size: 13.5px; line-height: 1.65; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.support__bar {
+  height: 14px; width: 100%;
+  background: var(--pink-soft);
+  border: 1px solid rgba(200, 96, 122, 0.22);
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 2px rgba(70, 45, 30, 0.08);
+}
+.support__bar-fill {
+  display: block; height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #f9c6d3, var(--pink));
+}
+.support__bar-label { margin: 7px 0 0; font-size: 12.5px; font-weight: 600; color: var(--pink-deep); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; }
 .support__buttons { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
 .support-btn {
   display: inline-flex; align-items: center; gap: 8px;
