@@ -138,6 +138,8 @@
   var chips = Array.prototype.slice.call(chipBar.querySelectorAll('.chip'));
   var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
   var empty = document.getElementById('galleryEmpty');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a[data-nav-filter]'));
+  var currentFilter = 'all';
 
   var EMPTY_COPY = {
     all: 'Nothing here yet — the first card lands soon.',
@@ -149,7 +151,18 @@
     'seoul-shops': 'More shop visits are on the way. Next time I will actually buy something.'
   };
 
+  function setNavCurrent(filter) {
+    navLinks.forEach(function (link) {
+      if (link.getAttribute('data-nav-filter') === filter) {
+        link.setAttribute('aria-current', 'page');
+      } else {
+        link.removeAttribute('aria-current');
+      }
+    });
+  }
+
   function apply(filter) {
+    currentFilter = filter;
     var shown = 0;
     cards.forEach(function (card) {
       /* a card may sit in more than one collection: data-category="teletubbies haul" */
@@ -162,6 +175,8 @@
     chips.forEach(function (chip) {
       chip.setAttribute('aria-pressed', chip.getAttribute('data-filter') === filter ? 'true' : 'false');
     });
+
+    setNavCurrent(filter);
 
     if (empty) {
       empty.classList.toggle('is-visible', shown === 0);
@@ -176,6 +191,28 @@
     }
   }
 
+  function filterFromLocation() {
+    var query = '';
+    if (window.URLSearchParams) {
+      var params = new URLSearchParams(location.search);
+      query = params.get('tag') || params.get('filter') || '';
+    }
+    if (query && EMPTY_COPY[query] !== undefined) { return query; }
+    var hash = (location.hash || '').replace('#', '');
+    if (hash && hash !== 'gallery' && EMPTY_COPY[hash] !== undefined) { return hash; }
+    return 'all';
+  }
+
+  function scrollToGallery() {
+    var target = document.getElementById('gallery');
+    if (!target) { return; }
+    try {
+      target.scrollIntoView({ behavior: 'instant', block: 'start' });
+    } catch (err) {
+      target.scrollIntoView(true);
+    }
+  }
+
   chipBar.addEventListener('click', function (event) {
     var chip = event.target.closest('.chip');
     if (!chip) { return; }
@@ -186,10 +223,40 @@
     }
   });
 
-  var initial = (location.hash || '').replace('#', '');
-  if (initial && initial !== 'gallery' && EMPTY_COPY[initial] !== undefined) {
-    apply(initial);
-  } else {
-    apply('all');
+  navLinks.forEach(function (link) {
+    if (link.getAttribute('data-nav-filter') !== 'all') { return; }
+    link.addEventListener('click', function (event) {
+      /* "All posts" while a ?tag= filter is open: #gallery is already in the URL, so no hashchange fires.
+         Reset the grid here instead of leaving the filtered cards up. */
+      if (/[?&](tag|filter)=/.test(location.search) || currentFilter !== 'all') {
+        event.preventDefault();
+        if (history.replaceState) { history.replaceState(null, '', location.pathname + '#gallery'); }
+        apply('all');
+        scrollToGallery();
+      }
+    });
+  });
+
+  /* nav links (Teletubbies / Sylvanian) open the home page as ?tag=... — support browser back/forward too */
+  window.addEventListener('hashchange', function () {
+    var hash = (location.hash || '').replace('#', '');
+    if (hash && EMPTY_COPY[hash] !== undefined) {
+      apply(hash);
+      return;
+    }
+    if (hash === 'gallery' || hash === '' || hash === 'main') {
+      /* "All posts" clicked while a ?tag= filter was open: show every card again */
+      if (history.replaceState && /[?&](tag|filter)=/.test(location.search)) {
+        history.replaceState(null, '', location.pathname + location.hash);
+      }
+      apply('all');
+    }
+  });
+
+  var initial = filterFromLocation();
+  apply(initial);
+  if (initial !== 'all' && (location.hash || '') !== '#gallery') {
+    /* opened as ?tag=teletubbies without #gallery: bring the filtered grid into view */
+    window.requestAnimationFrame(scrollToGallery);
   }
 })();

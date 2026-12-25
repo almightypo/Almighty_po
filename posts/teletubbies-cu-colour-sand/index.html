@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/css/style.css?v=20261221">
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261225">
 
 <!-- Google tag (gtag.js) — GA4 Measurement ID G-EQ1R5E0JH7 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-EQ1R5E0JH7"></script>
@@ -72,8 +72,10 @@
       </span>
     </a>
     <nav class="site-nav" aria-label="Main">
-      <a href="../../#gallery">All posts</a>
+      <a href="../../#gallery" data-nav-filter="all">All posts</a>
       <a href="../../#about">About</a>
+      <a href="../../?tag=teletubbies#gallery" data-nav-filter="teletubbies">Teletubbies</a>
+      <a href="../../?tag=sylvanian#gallery" data-nav-filter="sylvanian">Sylvanian</a>
     </nav>
   </div>
 </header>
@@ -452,6 +454,6 @@
   </div>
 </footer>
 
-<script src="../../assets/js/main.js" defer></script>
+<script src="../../assets/js/main.js?v=20261225" defer></script>
 </body>
 </html>
