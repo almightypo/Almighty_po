@@ -92,8 +92,6 @@
     <nav class="site-nav" aria-label="Main">
       <a href="../../#gallery">All posts</a>
       <a href="../../#about">About</a>
-      <!-- SUPPORT SLOT (header): swap href for your Ko-fi / Buy Me a Coffee page. -->
-      <a class="nav-cta" href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Tip jar</a>
     </nav>
   </div>
 </header>
@@ -321,10 +319,11 @@
           <p class="support__bar-label">7% ($10 / $150)</p>
         </div>
         <div class="support__buttons">
-          <!-- SUPPORT SLOT: replace this href with your Ko-fi page (e.g. https://ko-fi.com/almightypo). -->
-          <a class="support-btn" href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Buy me a coffee</a>
-          <!-- Optional second slot: Buy Me a Coffee / PayPal. Delete if unused. -->
-          <a class="support-btn support-btn--ghost" href="https://www.buymeacoffee.com/" target="_blank" rel="noopener">♡ Buy Me a Coffee</a>
+          <!-- TIP JAR: the Ko-fi account is not live yet — this opens the "coming soon" note in main.js. -->
+          <button class="support-btn" type="button" data-tip>
+            <img class="support-btn__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="24" height="24">
+            Buy me a Sylvanian skunk
+          </button>
         </div>
       </div>
 
@@ -416,7 +415,7 @@
       <div>
         <h4>Say hi</h4>
         <ul>
-          <li><a href="https://ko-fi.com/" target="_blank" rel="noopener">🦨 Buy me a coffee</a></li>
+          <li><button type="button" class="footer-link" data-tip><img class="footer-link__skunk" src="../../assets/images/skunk-tip.jpg" alt="" width="20" height="20"> Buy me a Sylvanian skunk</button></li>
           <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
           <li><a href="https://m.blog.naver.com/almightypo" target="_blank" rel="noopener">Korean blog (Naver)</a></li>
         </ul>
